@@ -1,6 +1,9 @@
-# DECO3500 Project
+# Yuqi Yang
+# Wenfang Has
+# Bokai Zhang
+# Zhiyuan Xu
+# Yi Yang
+# Yuanye Zhang
 
-[Main Character](Main-Character)
-[Main Character](Main-Character)
 
  

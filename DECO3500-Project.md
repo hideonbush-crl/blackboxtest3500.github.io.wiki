@@ -1,4 +1,1 @@
-# DECO3500 
-
-
- 
+The brief of the project  

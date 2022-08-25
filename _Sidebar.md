@@ -2,6 +2,7 @@
 [Home](./)  
 
 [Bokai Zhang](Bokai-Zhang)
+  - [Week5](Week5)
 
 [Yuqi Yang](Yuqi-Yang)
   - [Week5](Week5)

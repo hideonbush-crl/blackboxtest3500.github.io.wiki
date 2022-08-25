@@ -5,6 +5,8 @@
 
 [Yuqi Yang](Yuqi-Yang)
   - [Week5](Week5)
+  - [Week6](Week6)
+  - [Week7](Week7)
 
 [Wenfang Hao](Wenfang-Hao)
 

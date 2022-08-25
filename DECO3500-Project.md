@@ -1,2 +1,6 @@
-# DECO350 Project
-[Home](./)  
+# DECO3500 Project
+
+[Main Character](Main-Character)
+[Main Character](Main-Character)
+
+ 

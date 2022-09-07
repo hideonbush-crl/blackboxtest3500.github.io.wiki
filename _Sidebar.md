@@ -2,7 +2,7 @@
 [Home](./)  
 
 [Bokai Zhang](Bokai-Zhang)
-  - (Week6)[Week6](https://github.com/hideonbush-crl/Blackbox_Test_3500/wiki/Week-6--Bokai-Zhag%EF%BC%8846120063)
+  - (Week6)[Week6](https://github.com/hideonbush-crl/Blackbox_Test_3500/wiki/Week-6--Bokai-Zhag%EF%BC%8846120063))
 
 [Yuqi Yang](Yuqi-Yang)
   - [Week5](Week5)

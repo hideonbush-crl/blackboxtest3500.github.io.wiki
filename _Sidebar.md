@@ -2,8 +2,6 @@
 [Home](./)  
 
 [Interview and Interview Analysis](Interview-and-Interview-Analysis)
-  - [Interviews](Interviews)
-  - [Interview Analysis](Interview-Analysis)
 
 
 

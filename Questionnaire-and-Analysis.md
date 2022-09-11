@@ -1,4 +1,5 @@
 # Domain Research
+## first part
 ## intro
 Based on the analysis of our observations and the results of our searches, we found that people may have difficulty traveling during the epidemic, which may be related to their confidence in traveling. We created a questionnaire to investigate people's real perceptions and the current situation of travel and obtain a more accurate and reliable data source.
 

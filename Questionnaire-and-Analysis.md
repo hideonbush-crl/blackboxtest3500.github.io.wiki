@@ -28,4 +28,7 @@ The interviews indicated that over 60% of the participants made daily trips. 70%
 
 
 # Concept Proposal
+## intro
+Out of a large group of people, we chose travelers to be our target audience. To do this, we ran additional questionnaires to look for possible problems and design opportunities.
 
+link: https://forms.gle/RebPC1H88CRaLiaJ7

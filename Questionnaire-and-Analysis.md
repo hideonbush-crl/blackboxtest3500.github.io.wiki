@@ -1,21 +1,30 @@
 # Domain Research
 ## first part
-## intro
+### intro
 Based on the analysis of our observations and the results of our searches, we found that people may have difficulty traveling during the epidemic, which may be related to their confidence in traveling. We created a questionnaire to investigate people's real perceptions and the current situation of travel and obtain a more accurate and reliable data source.
 
-## analyse
-Of the many participants, 96.9% felt that it was the spread of the virus and its dangers that affected their confidence in traveling. And more than 30% of participants traveled every day. Nearly 90% were concerned about their own travel safety. And 70% of people canceled their scheduled trips because they were worried about the pandemic. More than 50% of people(18) scored their confidence in their trip below 5(10 is the highest).The above figures clearly show that the majority of respondents lack confidence in traveling and that this lack of confidence has become a social problem. Among them, three factors indirectly affect travel confidence: infrequent disinfection of public facilities, High-risk areas are not marked, And fear that people around may carry viruses. There are four external factors that may affect travel confidence: Incomplete grasp of information, Distrust of information sources(reliability), Cumbersome health certification process, Don't know how to use the technology promoted by the
+### analyze
+Of the many participants, 96.9% felt that the spread of the virus and its dangers affected their confidence in traveling. And more than 30% of participants traveled every day. Nearly 90% were concerned about their own travel safety. And 70% of people canceled their scheduled trips because they were worried about the pandemic. More than 50% of people(18) scored their confidence in their trip below 5(10 is the highest).The above figures clearly show that the majority of respondents lack confidence in traveling and that this lack of confidence has become a social problem. Among them, three factors indirectly affect travel confidence: infrequent disinfection of public facilities, High-risk areas are not marked, And fear that people around may carry viruses. There are four external factors that may affect travel confidence: Incomplete grasp of information, Distrust of information sources(reliability), Cumbersome health certification process, Don't know how to use the technology promoted by the
 government.
 
-## summary
+### summary
 
 To sum up, our research shows that people's confidence in traveling decreases significantly during pandemics. We will use different social and mobile technologies to help different groups of people to rediscover their confidence in traveling. Pandemics should not result in stopping humans from expanding their horizons. Our technological achievements can be achieved by preventing pandemics in advance and simplifying the process of testing for pandemics. After using it, people will be able to enjoy healthier and more convenient travel during a pandemic.
 
-link:https://forms.gle/ofXrugxSRbtYAv7E9 
+
+### link:
+https://forms.gle/ofXrugxSRbtYAv7E9 
 
 
-
+## second part
+### intro
 After proving that low confidence in travel has become a social problem, we decided to look for people who were most likely to need help (the target group) individually and use this as a basis for finding design opportunities. For this purpose, the following questionnaire was created (for different groups of people)
+
+### analyze(visually impaired)
+In order to investigate and confirm the current situation of the Chinese people regarding their confidence in travelling, an interview with only residents living in China was used as a tool to collect data to make the result more reliable. Questionnaire link: https://forms.gle/U4722vX3Ex1Bbn8R7 
+
+The interviews indicated that over 60% of the participants made daily trips. 70% of participants were confident in their travel and felt there was nothing to worry about. In addition, more than half of the participants felt that travelling was virtually risk-free in the current environment. And 85% rated their confidence in travelling as more than 3 out of 5. This means that the majority of participants have a positive attitude towards travelling. When I analysed the data in more depth, I found that almost all participants with positive attitudes appreciated the health kit. One participant said, "It is the health kit that gives me confidence in travelling". The graphs are shown below:
+
 
 
 # Concept Proposal

@@ -12,7 +12,7 @@ Q5:Do you often travel during a pandemic? How often?
 Q6:What is your preferred mode of travel during an epidemic?  
 Q7:What do you think are some ways to increase confidence in travelling during an epidemic?  
 
-Interview 1 
+**Interview 1  **
 Q1:What is your age and occupation?
 Respondent A: Hi! I am a university student for now and I am 22 years old.
 
@@ -37,7 +37,7 @@ Respondent A: Find a good destination, somewhere less crowded. Less contact with
 End
 Respondent A:Does it help? Oh great. No worries!
 
-Interview 2 
+**Interview 2  **
 Q1:What is your age and occupation?
 I'm 63 years old and I'm a retired teacher.
 
@@ -59,7 +59,7 @@ If it's a short distance, I would choose to walk. However, for longer distances 
 Q7:What do you think are some ways to increase confidence in travelling during an epidemic?
 I think wearing a mask when you go out, keeping your hands clean, and then avoiding crowded places.
 
-Interview 3 
+**Interview 3  **
 Q1:What is your age and occupation?
 I am 21 years old and my occupation is a student.
 
@@ -81,7 +81,7 @@ I prefer to travel by private car, but I don't own a car, so I can only use the 
 Q7:What do you think are some ways to increase confidence in travelling during an epidemic?
 I think that when people can clearly know if the area around them is safe, it can effectively improve people's confidence in travel.
 
-Interview 4 
+**Interview 4  **
 Q1: What is your age and occupation?
 I am an HR manager, and I am 35 years old.
 
@@ -103,7 +103,7 @@ I prefer to drive myself to places if they are accessible by car, as I don't hav
 Q7: What do you think are some ways to increase confidence in travelling during an epidemic?
 If people can take the initiative to wear masks and increase their social distance in public areas, this will put those around you at ease. During a pandemic, it would also give people more peace of mind to know when public facilities are sanitised.
 
-Interview 5 
+**Interview 5  **
 Q1:What is your age and occupation?
 I’m 27 years old now, and my job is an uber driver.
 
@@ -131,6 +131,192 @@ I'm not really sure, but as far as I'm concerned, if I can see that an area is a
 ## Individual interview
 ### intro
 Additional interviews for different target users
+
+### **Individual interview scripts (Wenfang Hao)  **
+Question 1: Have you travelled recently? What transport did you use? What public shared devices have you used during your travel?
+Interviewees responses:
+1.	Yes, airplane, taxi and buses. Self-check in machine, top-up machine.
+2.	Yes, taxi and train. Ticket vending machine.
+3.	Yes, my own car. ATM.
+4.	Yes, my car. Queueing machine in hospital.
+5.	Yes, airplane, my car. ATM, self-check in machine.
+ 
+ Question 2: How is your confidence in travelling? Why?
+Interviewees responses:
+1.	Quite low, because there is a concern about not knowing if people around you are covid positive, there are also many asymptomatic people now, and also there are many people who choose not to continue wearing masks. There is also the concern about not sterilising when using public shared facilities, such as buying tickets.
+2.	Not high, fear of infection in crowded areas, and many areas are not disinfected.
+3.	Not bad, if 10 is high, I give it 6. I don't come into contact with too many people when I travel by car.
+4.	With the recent increase in the number of infections, my confidence to travel is not high. But in hospital I don't worry about the risk of infection because I can see the staff sterilising all the time and everyone else is well-protected.
+5.	Influenced by covid. Travel is less efficient, for example destinations sometimes need results of covid tests within a certain time frame. But sometimes I don't think as much when I have to go out, I’ll prepare myself properly.
+ 
+Question 3: How did you feel different (psychologically and physically) when travelling under the pandemic than before?
+Interviewees responses:
+1.	I chose not to go to crowded places, started to care if people around me wore masks in public places, and started to care about more about social distance.
+2.	I choose to go to less crowded places and try not to touch door handles and lift button in public places. Pay more attention to disinfection now and getting around is also more of a hassle now that you need to scan a code to enter the premises.
+3.	I was beginning to be concerned about the risk of infection and wanted to keep as far away from other people as possible.
+4.	I would worry about the risk of infection and also be concerned about the risk to the community that might result from my own inadequate protection methods.
+5.	Unwilling to communicate and keep social distance from others.
+  
+Question 4: What are your thoughts on using public devices (e.g., self-check-in machine, self-checkout machine, ATM) when travelling?
+Interviewees responses:
+1.	There are concerns about whether devices are disinfected timely after others have used them, I would expect public devices to be disinfected every time it is used.
+2.	I have concerns when a lot of people have used them in the pandemic, so I sometimes bring my own disinfectant wipes but it's a bit of a complication.
+3.	It is only used when it has to be used and avoided in normal times. This is because it is unlikely to be disinfected regularly, and some people don't care much about it, which is a problem for those who do.
+4.	If using public shared devices outside the hospital, I would choose to disinfect them before use. I would certainly hope that the staff responsible would increase the frequency of disinfection of the equipment.
+5.	I would say that all devices in public places should be disinfected regularly.
+ 
+Question 5: Would you use these public devices if they were sanitised at a high frequency?
+Interviewees responses:
+1.	Of course, I would like to see frequent disinfection in all public areas.
+2.	Yes, better than nothing.
+3.	Not really. Disinfection may not be thorough, and I would choose to keep contact with public facilities to a minimum when in a confined space. And I disinfected my hands after using public facilities, but it's too much of a bother.
+4.	Will not, there is still a risk present.
+5.	No, because there are always confirmed numbers of infections  people and I still try to avoid using public facilities.
+ 
+Question 6: Would you choose to use a technology that allowed you to contactless sanitise public shared equipment when travelling (e.g., disinfection will be done by waving your hand at the device)? Why?
+Interviewees responses:
+1.	Yes, I think people who care or don't care about disinfection will use it as the interesting interaction, allowing people to use public equipment with greater confidence
+2.	Yes, it sounds convenient. I would have felt more comfortable using it if I had seen the disinfection process with.
+3.	I would be willing to use it. If it' s always disinfected, there is no difference in the use of the public devices as before the pandemic.
+4.	It will be used because of the reduced risk of infection in public places, the ease of interaction, time saving and efficiency. There could also be an indication about when is the last time that the machine is sanitised.
+5.	Yes, contactless, prompt disinfection and much more convenient. But not one that smells too bad or sprays a lot of sanitisers. Newer technologies such as UV disinfection and designs that appear harmless to people are acceptable to most people.
+ 
+ Question 7: What other improvements would make you feel more confident about travelling?
+Interviewees responses:
+1.	It is also necessary for others to wear masks in public and to disinfect promptly.
+2.	I would choose to protect myself by wearing a mask or something like that, because sometimes it's not practical to control other people from wearing masks.
+3.	Control the number of infected people.
+4.	Possibly to simplify the process of travel?
+5.	A more high-tech mask to keep out viruses?
+Differentiate the use of equipment/public transport with people who contact with an infected person or a positive result AND non-infected people. But not easy to achieve, it’s relying on people's consciousness.
+
+### **Individual interview scripts (Bokai Zhang)  **
+Interview 1
+Q1:What is your age and occupation?
+Respondent A: Hi! I am a university student for now and I am 22 years old.
+
+Q2:What factors do you think will affect confidence in travelling during the pandemic?
+Respondent A: Lmao, isn't it the pandemic itself that affects confidence the most? Like how quickly the pandemic spreads and whether it will kill me or make me uncomfortable? The route of transmission is also important, I think, and if it's easy to protect against it, then it won't affect my confidence anymore.
+
+Q3:Do you use public areas/facilities during the pandemic? What about frequency?
+Respondent A: Of course not! Mate,some heavily used public facilities can be full of viruses during a pandemic. But you can't avoid going into public areas if you're travelling, but try to cut down maybe.
+
+Q4:What do you think are the main difficulties people encounter when travelling during the pandemic?
+Respondent A: It must be how to avoid catching the virus. Everyone would like to travel safely and come back again safely, without causing trouble to those around them.
+
+Q5:Do you often travel during a pandemic? How often?
+Respondent A: I really want to travel, I am still a student after all, but how often I travel depends on the severity of the pandemic. If it's just going to cause me a minor one like a cold, I don’t really care.
+
+Q6:What is your preferred mode of travel during an epidemic?
+Respondent A: If not far away, of course drive. Driving will ensure that you are separated from people with the virus on the road. For long distances, it feels dangerous to travel every way. Maybe a private jet would solve all the problems? LOL
+
+Q7:What do you think are some ways to increase confidence in travelling during an epidemic?
+Respondent A: Find a good destination, somewhere less crowded. Less contact with others reduces the chance of getting sick.
+
+End
+Respondent A:Does it help? Oh great. No worries!
+
+### **Individual interview scripts (Yuanye Zhang)  **
+### interview questions  
+Q1. May I ask your age?  
+Q2.Is it convenient to ask what is the condition of your eyes?  
+Q3. How long has this condition lasted?  
+Q4. How has your visual impairment affected your travels?  
+Q5. Did your visual impairment have any additional impact on your travel during the outbreak?  
+Q6. On a scale of 10, how would you rate your confidence in travelling?  
+Q7. What do you think affected your confidence in travelling?  
+Q8. What do you think about Health kit?  
+Q9. What do you think could be improved about Health kit?  
+Q10. If there was a technology that could help you restore your travel confidence, what features (functions) do you think the technology should have.
+### individual interview scripts  
+Interviewee A
+Q1. How old are you?
+A: I am 44 years old
+Q2. Can you tell me what is the condition of your eye?
+A: My eye is necrotic due to keratitis
+Q3. How long has this condition lasted?
+A: I have been blind since my early twenties.
+Q4. What impact does your visual impairment have on your mobility?
+A: It has affected me so much that I am basically unable to travel alone, even with a guide dog, and my family does not feel comfortable with me travelling alone.
+Q5. During the epidemic, did your visual impairment have any additional impact on your travels?
+A: Of course, this is now such a strict check on the epidemic. You have to register everywhere you go, and it's a pain in the ass. I can't see anywhere and it takes time and effort to get registered. I'd rather stay at home!
+Q6. On a scale of 10, how would you rate your confidence in travelling?
+A: 3 out of 10, I think it's a lot of hassle to go out.
+Q7. What do you think affects your confidence in travelling?
+A: As I said earlier, it's too much trouble to go out, and it's not enough to bother yourself, but too much to bother others. Forget about it.
+Q8. What do you think of Healthpak?
+A: This app is quite useful; it's a hassle, but it really works, but unfortunately, I can't use it myself.
+Q9. What do you think could be improved about Healthpak?
+A: I think it would be a great improvement if we could use it. But there's nothing we can do about it; we can't even use this kind of electronic product properly nowadays.
+Q10. If there was a technology that could help you restore your confidence in travelling, what features (functions) do you think it should have?
+A: I think, now that technology is so advanced, we could have barrier-free access for people like us! With wearable devices or something, it would be possible to automate machines to detect if we are at risk or automate registration or something.
+
+Interviewee B
+Q1. May I ask your age?
+A: I am 22 years old.
+Q2.Is it convenient to ask what the condition of your eyes is?
+I have polarised amblyopia and have had it for over ten years.
+Q3. How long has this condition last?
+A: Since I was six years old, it has been 16 years.
+Q4. How has your visual impairment affected your travel?
+A: It is very difficult to get around, and I need to be accompanied by my family.
+Q5. During the epidemic, did your visual impairment have any additional impact on your travels?
+A: Yes, I often had to take my mobile phone out to scan Healthpak. It was very cumbersome for me.
+Q6. On a scale of 10, how would you rate your confidence in travelling?
+3 out of 10
+Q7. What do you think affects your confidence in travelling?
+A: Not being able to see the road.
+Q8. What do you think about Healthpac?
+A: It's kind of a national policy, but people still need to respond positively to it.
+Q9. What do you think can be improved about Healthpak?
+A: I think the NFC function can be added, which only requires the phone to be close to verify, reducing the time wasted in scanning the code.
+Q10. If there was a technology that could help you restore confidence in travelling, what features (functions) do you think the technology should have A: Technology
+I think the technology needs to have a strong guidance function. Mainly, it would be good to be able to use it myself. Otherwise, I would have to bother my family to accompany me every time I go out. It's too stressful.
+
+Interviewee C
+Q1. May I ask your age?
+A: 30 years old this year
+Q2.Is it convenient to ask what is the condition of your eyes?
+A: Retinal detachment caused by trauma when I was a child.
+Q3. How long has this condition lasted?
+A: It has been 20 years
+Q4. How has your visual impairment affected your travel?
+A: Not being able to travel independently is a problem.
+Q5. Did your visual impairment have any additional impact on your travels during the epidemic?
+A: I hardly go out now.
+Q6. On a scale of 10, how would you rate your confidence in travelling?
+A: 3 out of 10
+Q7. What do you think affected your confidence in travelling?
+A: Visual impairment, lack of confidence
+Q8. What do you think of Healthpak?
+A: I don't find Healthpak very convenient, it's a hassle to use it everywhere I go.
+Q9. What do you think could be improved about Healthpak?
+A: I would like to see a quicker process to complete the Healthpak registration.
+Q10. If there was a technology that could help you restore your confidence in travelling, what features (functions) do you think it should have
+A: I think it must be relatively simple to use.
+Interviewee D
+Q1. May I ask your age?
+A: 27 years old
+Q2.Is it convenient to ask what is the condition of your eyes?
+A: I am rather severely amblyopic.
+Q3.How long has this condition lasted?
+A:It has to be more than 10 years
+Q4.How has your visual impairment affected your travels?
+A: It is definitely not easy to get around, and I am often affected by external factors such as car horns.
+Q5. During the epidemic, did your visual impairment have any additional impact on your travels?
+A:The epidemic prevention and control caused public resources to be stretched, and there was no extra care for special people like us, so I think it was still more inconvenient than before.
+Q6. How would you rate your confidence in travelling if the score is 10 out of 10?
+A: 1 out of 10
+Q7. What do you think affects your confidence in travelling?
+A: It is not safe for me to go out, so I try to go out less often
+Q8. What do you think about Health kit?
+A:The system of Healthpak is not very convenient, and it often gets stuck, which is not very good.
+Q9. What do you think can be improved about Healthpak?
+A: It could be more stable and faster.
+Q10. If there is a technology that can help you restore confidence in travelling, what features (functions) do you think the technology should have
+A:I think it needs to be more simple and clear so that we, the special people, can use it more comfortably.
+
+
 
 
 

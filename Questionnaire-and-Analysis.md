@@ -29,7 +29,7 @@ The interviews indicated that over 60% of the participants made daily trips. 70%
 
 # Concept Proposal
 ## intro
-Out of a large group of people, we chose travelers as our target audience. To do this, we ran additional questionnaires to look for possible problems and design opportunities.一共有25人参与了本次的问卷，其中有10个女人，15个男人。在年龄方面，有3个
+Out of a large group of people, we chose travelers as our target audience. To do this, we ran additional questionnaires to look for possible problems and design opportunities.一共有25人参与了本次的问卷，其中有17个男人，8个女人。在年龄方面，1个人（4%）在1~15岁之间，6个人（24%）在15~30岁之间，5个人（20%）在30~50岁之间，3个人（12%）在50~65岁之间，有10个人（40%）的年龄大于65岁。其中有36%的人会进行每日出行，并且有88%的参与者在疫情期间进行过旅行，其中将近一半的人是按年进行旅行。这意味着有超过一半的人会在一年内进行多次旅行。在有关出行信息的打分中，有64%的参与者给予了负面的评分，有20%的人保持中立，只有16%的给出了积极的评分。这足以说明人们仍然有旅行的需求但是大多人缺少出行信心。随着更深入的分析一共有三种因素影响着旅客的出行信心。
 
 link: https://forms.gle/Ej2Zwn9612FEkHzM6
 

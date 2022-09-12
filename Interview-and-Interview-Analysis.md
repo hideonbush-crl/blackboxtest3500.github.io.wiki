@@ -229,51 +229,51 @@ Q8. What do you think about Health kit?
 Q9. What do you think could be improved about Health kit?  
 Q10. If there was a technology that could help you restore your travel confidence, what features (functions) do you think the technology should have.
 ### individual interview scripts  
-Interviewee A
-Q1. How old are you?
-A: I am 44 years old
-Q2. Can you tell me what is the condition of your eye?
-A: My eye is necrotic due to keratitis
-Q3. How long has this condition lasted?
-A: I have been blind since my early twenties.
-Q4. What impact does your visual impairment have on your mobility?
-A: It has affected me so much that I am basically unable to travel alone, even with a guide dog, and my family does not feel comfortable with me travelling alone.
-Q5. During the epidemic, did your visual impairment have any additional impact on your travels?
-A: Of course, this is now such a strict check on the epidemic. You have to register everywhere you go, and it's a pain in the ass. I can't see anywhere and it takes time and effort to get registered. I'd rather stay at home!
-Q6. On a scale of 10, how would you rate your confidence in travelling?
-A: 3 out of 10, I think it's a lot of hassle to go out.
-Q7. What do you think affects your confidence in travelling?
-A: As I said earlier, it's too much trouble to go out, and it's not enough to bother yourself, but too much to bother others. Forget about it.
-Q8. What do you think of Healthpak?
-A: This app is quite useful; it's a hassle, but it really works, but unfortunately, I can't use it myself.
-Q9. What do you think could be improved about Healthpak?
-A: I think it would be a great improvement if we could use it. But there's nothing we can do about it; we can't even use this kind of electronic product properly nowadays.
-Q10. If there was a technology that could help you restore your confidence in travelling, what features (functions) do you think it should have?
-A: I think, now that technology is so advanced, we could have barrier-free access for people like us! With wearable devices or something, it would be possible to automate machines to detect if we are at risk or automate registration or something.
+Interviewee A  
+Q1. How old are you?  
+A: I am 44 years old  
+Q2. Can you tell me what is the condition of your eye?  
+A: My eye is necrotic due to keratitis  
+Q3. How long has this condition lasted?  
+A: I have been blind since my early twenties.  
+Q4. What impact does your visual impairment have on your mobility?  
+A: It has affected me so much that I am basically unable to travel alone, even with a guide dog, and my family does not feel comfortable with me travelling alone.  
+Q5. During the epidemic, did your visual impairment have any additional impact on your travels?  
+A: Of course, this is now such a strict check on the epidemic. You have to register everywhere you go, and it's a pain in the ass. I can't see anywhere and it takes time and effort to get registered. I'd rather stay at home!  
+Q6. On a scale of 10, how would you rate your confidence in travelling?  
+A: 3 out of 10, I think it's a lot of hassle to go out.  
+Q7. What do you think affects your confidence in travelling?  
+A: As I said earlier, it's too much trouble to go out, and it's not enough to bother yourself, but too much to bother others. Forget about it.  
+Q8. What do you think of Healthpak?  
+A: This app is quite useful; it's a hassle, but it really works, but unfortunately, I can't use it myself.  
+Q9. What do you think could be improved about Healthpak?  
+A: I think it would be a great improvement if we could use it. But there's nothing we can do about it; we can't even use this kind of electronic product properly nowadays.  
+Q10. If there was a technology that could help you restore your confidence in travelling, what features (functions) do you think it should have?  
+A: I think, now that technology is so advanced, we could have barrier-free access for people like us! With wearable devices or something, it would be possible to automate machines to detect if we are at risk or automate registration or something.  
 
-Interviewee B
-Q1. May I ask your age?
-A: I am 22 years old.
-Q2.Is it convenient to ask what the condition of your eyes is?
-I have polarised amblyopia and have had it for over ten years.
-Q3. How long has this condition last?
-A: Since I was six years old, it has been 16 years.
-Q4. How has your visual impairment affected your travel?
-A: It is very difficult to get around, and I need to be accompanied by my family.
-Q5. During the epidemic, did your visual impairment have any additional impact on your travels?
-A: Yes, I often had to take my mobile phone out to scan Healthpak. It was very cumbersome for me.
-Q6. On a scale of 10, how would you rate your confidence in travelling?
+Interviewee B  
+Q1. May I ask your age?  
+A: I am 22 years old.  
+Q2.Is it convenient to ask what the condition of your eyes is?  
+I have polarised amblyopia and have had it for over ten years.  
+Q3. How long has this condition last?  
+A: Since I was six years old, it has been 16 years.  
+Q4. How has your visual impairment affected your travel?  
+A: It is very difficult to get around, and I need to be accompanied by my family.  
+Q5. During the epidemic, did your visual impairment have any additional impact on your travels?  
+A: Yes, I often had to take my mobile phone out to scan Healthpak. It was very cumbersome for me.  
+Q6. On a scale of 10, how would you rate your confidence in travelling?  
 3 out of 10
-Q7. What do you think affects your confidence in travelling?
-A: Not being able to see the road.
-Q8. What do you think about Healthpac?
-A: It's kind of a national policy, but people still need to respond positively to it.
-Q9. What do you think can be improved about Healthpak?
-A: I think the NFC function can be added, which only requires the phone to be close to verify, reducing the time wasted in scanning the code.
-Q10. If there was a technology that could help you restore confidence in travelling, what features (functions) do you think the technology should have A: Technology
-I think the technology needs to have a strong guidance function. Mainly, it would be good to be able to use it myself. Otherwise, I would have to bother my family to accompany me every time I go out. It's too stressful.
+Q7. What do you think affects your confidence in travelling?  
+A: Not being able to see the road.  
+Q8. What do you think about Healthpac?  
+A: It's kind of a national policy, but people still need to respond positively to it.  
+Q9. What do you think can be improved about Healthpak?  
+A: I think the NFC function can be added, which only requires the phone to be close to verify, reducing the time wasted in scanning the code.  
+Q10. If there was a technology that could help you restore confidence in travelling, what features (functions) do you think the technology should have A: Technology  
+A: I think the technology needs to have a strong guidance function. Mainly, it would be good to be able to use it myself. Otherwise, I would have to bother my family to accompany me every time I go out. It's too stressful.  
 
-Interviewee C
+Interviewee C  
 Q1. May I ask your age?
 A: 30 years old this year
 Q2.Is it convenient to ask what is the condition of your eyes?
@@ -294,7 +294,8 @@ Q9. What do you think could be improved about Healthpak?
 A: I would like to see a quicker process to complete the Healthpak registration.
 Q10. If there was a technology that could help you restore your confidence in travelling, what features (functions) do you think it should have
 A: I think it must be relatively simple to use.
-Interviewee D
+
+Interviewee D  
 Q1. May I ask your age?
 A: 27 years old
 Q2.Is it convenient to ask what is the condition of your eyes?

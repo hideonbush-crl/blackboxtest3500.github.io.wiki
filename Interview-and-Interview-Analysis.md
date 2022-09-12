@@ -1,4 +1,142 @@
 # Domain Research
+## group interview
+## intro
+In this section, a large number of researches was carried out to identify social problems and design opportunities. In order to verify the results of the search and the questionnaire and to make the conclusions more reliable, an interview was used to collect the data.
+
+## Interview questions & script
+Q1:What is your age and occupation?
+Q2:What factors do you think will affect confidence in travelling during the pandemic?
+Q3:Do you use public areas/facilities during the pandemic? What about frequency?
+Q4:What do you think are the main difficulties people encounter when travelling during the pandemic?
+Q5:Do you often travel during a pandemic? How often?
+Q6:What is your preferred mode of travel during an epidemic?
+Q7:What do you think are some ways to increase confidence in travelling during an epidemic?
+
+Interview 1
+Q1:What is your age and occupation?
+Respondent A: Hi! I am a university student for now and I am 22 years old.
+
+Q2:What factors do you think will affect confidence in travelling during the pandemic?
+Respondent A: Lmao, isn't it the pandemic itself that affects confidence the most? Like how quickly the pandemic spreads and whether it will kill me or make me uncomfortable? The route of transmission is also important, I think, and if it's easy to protect against it, then it won't affect my confidence anymore.
+
+Q3:Do you use public areas/facilities during the pandemic? What about frequency?
+Respondent A: Of course not! Mate,some heavily used public facilities can be full of viruses during a pandemic. But you can't avoid going into public areas if you're travelling, but try to cut down maybe.
+
+Q4:What do you think are the main difficulties people encounter when travelling during the pandemic?
+Respondent A: It must be how to avoid catching the virus. Everyone would like to travel safely and come back again safely, without causing trouble to those around them.
+
+Q5:Do you often travel during a pandemic? How often?
+Respondent A: I really want to travel, I am still a student after all, but how often I travel depends on the severity of the pandemic. If it's just going to cause me a minor one like a cold, I don’t really care.
+
+Q6:What is your preferred mode of travel during an epidemic?
+Respondent A: If not far away, of course drive. Driving will ensure that you are separated from people with the virus on the road. For long distances, it feels dangerous to travel every way. Maybe a private jet would solve all the problems? LOL
+
+Q7:What do you think are some ways to increase confidence in travelling during an epidemic?
+Respondent A: Find a good destination, somewhere less crowded. Less contact with others reduces the chance of getting sick.
+
+End
+Respondent A:Does it help? Oh great. No worries!
+
+Interview 2
+Q1:What is your age and occupation?
+I'm 63 years old and I'm a retired teacher.
+
+Q2:What factors do you think will affect confidence in travelling during the pandemic?
+The biggest factor that affected my confidence in travelling during the outbreak was the fear of contracting the disease. Even though the government has mandated the wearing of masks during the epidemic, there are still some citizens who are not actively cooperating. This greatly increased the transmission rate of the epidemic and affected my usual travelling.
+
+Q3:Do you use public areas/facilities during the pandemic? What about frequency?
+I often take the bus to my daughter's house to visit my grandchildren on weekends.
+
+Q4:What do you think are the main difficulties people encounter when travelling during the pandemic?
+During the epidemic the government provided everyone with a health testing app to see which areas had more severe outbreaks. However, it was a little difficult for me to use, and I usually rarely use my smartphone.
+
+Q5:Do you often travel during a pandemic? How often?
+Yes, I have to go down to the food market almost every day to do my shopping.
+
+Q6:What is your preferred mode of travel during an epidemic?
+If it's a short distance, I would choose to walk. However, for longer distances I would prefer public transportation, and of course, I would occasionally drive myself.
+
+Q7:What do you think are some ways to increase confidence in travelling during an epidemic?
+I think wearing a mask when you go out, keeping your hands clean, and then avoiding crowded places.
+
+Interview 3
+Q1:What is your age and occupation?
+I am 21 years old and my occupation is a student.
+
+Q2:What factors do you think will affect confidence in travelling during the pandemic?
+I think the biggest factor is that I can't see the real-time data of the pandemic, and I can't know the physical condition of the people around me.
+
+Q3:Do you use public areas/facilities during the pandemic? What about frequency?
+I will use public facilities during the pandemic. Because I am a student, I take the bus to school every day.
+
+Q4:What do you think are the main difficulties people encounter when travelling during the pandemic?
+I think the main issue during the pandemic is government restrictions on travel, such as people not being able to travel to other countries.
+
+Q5:Do you often travel during a pandemic? How often?
+I often travel during the pandemic, about five times a week.
+
+Q6:What is your preferred mode of travel during an epidemic?
+I prefer to travel by private car, but I don't own a car, so I can only use the bus.
+
+Q7:What do you think are some ways to increase confidence in travelling during an epidemic?
+I think that when people can clearly know if the area around them is safe, it can effectively improve people's confidence in travel.
+
+Interview 4
+Q1: What is your age and occupation?
+I am an HR manager, and I am 35 years old.
+
+Q2: What factors do you think will affect confidence in travelling during the pandemic?
+I would say fear of infection affects my confidence in travelling the most because sometimes I have to travel and come into contact with a lot of people in the process and worry that I will unknowingly get infected and there will be a risk that I might bring to my family. There is also the fact that by this time in the pandemic, many people are no longer taking care of protection, which also affects my confidence in travelling.
+
+Q3: Do you use public areas/facilities during the pandemic? What about frequency?
+Yes, especially when I'm on a business trip, self-check-in, and seats in the airport.
+
+Q4: What do you think are the main difficulties people encounter when travelling during the pandemic?
+People around you are not well protected. Also, the main thing for me is that I don't know if the public facilities are always disinfected when I contact them. 
+
+Q5: Do you often travel during a pandemic? How often?
+Yes, on average once every fortnight.
+
+Q6: What is your preferred mode of travel during an epidemic?
+I prefer to drive myself to places if they are accessible by car, as I don't have to come into contact with many people and public facilities.
+
+Q7: What do you think are some ways to increase confidence in travelling during an epidemic?
+If people can take the initiative to wear masks and increase their social distance in public areas, this will put those around you at ease. During a pandemic, it would also give people more peace of mind to know when public facilities are sanitised.
+
+Interview 5
+Q1:What is your age and occupation?
+I’m 27 years old now, and my job is an uber driver.
+
+Q2:What factors do you think will affect confidence in travelling during the pandemic?
+As we all know, there are many ways of spreading the epidemic. The virus will spread through the air, touch and other ways. And viruses similar to COVID-19 are highly contagious. During my travel, I will inevitably pass through many public places. I am not sure whether there are virus carriers in these public areas, which makes me very worried about whether I will catch the virus from close contact with virus carriers during my travels.
+
+Q3:Do you use public areas/facilities during the pandemic? What about frequency?
+Yes, it certainly will. I go to many public places almost every day. You know, being a driver is like that, and I meet a lot of strangers every day. And I eat in different restaurants every day.
+
+Q4:What do you think are the main difficulties people encounter when travelling during the pandemic?
+I think the most difficult thing is how to gather information about the situation in a particular area. I think a lot of the information collected from social media can't be trusted.
+
+Q5:Do you often travel during a pandemic? How often?
+Yes, I go out everyday.
+
+Q6:What is your preferred mode of travel during an epidemic?
+Of course, I choose to use my own car to travel, which can avoid close contact with other people.
+
+Q7:What do you think are some ways to increase confidence in travelling during an epidemic?
+I'm not really sure, but as far as I'm concerned, if I can see that an area is absolutely virus-free, then I'll feel confident going to that area.
+
+
+
+
+## Individual interview
+### intro
+Additional interviews for different target users
+
+
+
+
+
+
 # Concept Proposal
 ## Analysis
 After conducting a series of interviews, we identified the following problems encountered by older people before and during their travels.

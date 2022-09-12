@@ -3,7 +3,7 @@
 ## intro
 In this section, a large number of researches was carried out to identify social problems and design opportunities. In order to verify the results of the search and the questionnaire and to make the conclusions more reliable, an interview was used to collect the data.
 
-## Interview questions & script
+## Interview questions & script  
 Q1:What is your age and occupation? 
 Q2:What factors do you think will affect confidence in travelling during the pandemic? 
 Q3:Do you use public areas/facilities during the pandemic? What about frequency? 

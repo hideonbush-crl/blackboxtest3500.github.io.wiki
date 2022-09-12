@@ -21,15 +21,17 @@ https://forms.gle/ofXrugxSRbtYAv7E9
 After proving that low confidence in travel has become a social problem, we decided to look for people who were most likely to need help (the target group) individually and use this as a basis for finding design opportunities. For this purpose, the following questionnaire was created (for different groups of people)
 
 ### analyze(visually impaired)
-In order to investigate and confirm the current situation of the Chinese people regarding their confidence in travelling, an interview with only residents living in China was used as a tool to collect data to make the result more reliable. Questionnaire link: https://forms.gle/U4722vX3Ex1Bbn8R7 
+In order to investigate and confirm the current situation of the Chinese people regarding their confidence in traveling, an interview with only residents living in China was used as a tool to collect data to make the result more reliable. Questionnaire link: https://forms.gle/U4722vX3Ex1Bbn8R7 
 
-The interviews indicated that over 60% of the participants made daily trips. 70% of participants were confident in their travel and felt there was nothing to worry about. In addition, more than half of the participants felt that travelling was virtually risk-free in the current environment. And 85% rated their confidence in travelling as more than 3 out of 5. This means that the majority of participants have a positive attitude towards travelling. When I analysed the data in more depth, I found that almost all participants with positive attitudes appreciated the health kit. One participant said, "It is the health kit that gives me confidence in travelling". The graphs are shown below:
+The interviews indicated that over 60% of the participants made daily trips. 70% of participants were confident in their travel and felt there was nothing to worry about. In addition, more than half of the participants felt that traveling was virtually risk-free in the current environment. And 85% rated their confidence in traveling as more than 3 out of 5. This means that the majority of participants have a positive attitude towards traveling. When I analysed the data in more depth, I found that almost all participants with positive attitudes appreciated the health kit. One participant said, "It is the health kit that gives me confidence in travelling". The graphs are shown below:
 
 
 
 # Concept Proposal
 ## intro
-Out of a large group of people, we chose travelers as our target audience. To do this, we ran additional questionnaires to look for possible problems and design opportunities.
+Out of a large group of people, we chose travelers as our target audience. To do this, we ran additional questionnaires to look for possible problems and design opportunities.一共有25人参与了本次的问卷，其中有10个女人，15个男人。在年龄方面，有3个
 
 link: https://forms.gle/Ej2Zwn9612FEkHzM6
+
+根据问卷的结果，
 

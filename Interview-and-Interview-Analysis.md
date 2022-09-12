@@ -274,48 +274,48 @@ Q10. If there was a technology that could help you restore confidence in travell
 A: I think the technology needs to have a strong guidance function. Mainly, it would be good to be able to use it myself. Otherwise, I would have to bother my family to accompany me every time I go out. It's too stressful.  
 
 Interviewee C  
-Q1. May I ask your age?
-A: 30 years old this year
-Q2.Is it convenient to ask what is the condition of your eyes?
-A: Retinal detachment caused by trauma when I was a child.
-Q3. How long has this condition lasted?
-A: It has been 20 years
-Q4. How has your visual impairment affected your travel?
-A: Not being able to travel independently is a problem.
-Q5. Did your visual impairment have any additional impact on your travels during the epidemic?
-A: I hardly go out now.
-Q6. On a scale of 10, how would you rate your confidence in travelling?
-A: 3 out of 10
-Q7. What do you think affected your confidence in travelling?
-A: Visual impairment, lack of confidence
-Q8. What do you think of Healthpak?
-A: I don't find Healthpak very convenient, it's a hassle to use it everywhere I go.
-Q9. What do you think could be improved about Healthpak?
-A: I would like to see a quicker process to complete the Healthpak registration.
-Q10. If there was a technology that could help you restore your confidence in travelling, what features (functions) do you think it should have
-A: I think it must be relatively simple to use.
+Q1. May I ask your age?  
+A: 30 years old this year  
+Q2.Is it convenient to ask what is the condition of your eyes?  
+A: Retinal detachment caused by trauma when I was a child.  
+Q3. How long has this condition lasted?  
+A: It has been 20 years  
+Q4. How has your visual impairment affected your travel?  
+A: Not being able to travel independently is a problem.  
+Q5. Did your visual impairment have any additional impact on your travels during the epidemic?  
+A: I hardly go out now.  
+Q6. On a scale of 10, how would you rate your confidence in travelling?  
+A: 3 out of 10  
+Q7. What do you think affected your confidence in travelling?  
+A: Visual impairment, lack of confidence  
+Q8. What do you think of Healthpak?  
+A: I don't find Healthpak very convenient, it's a hassle to use it everywhere I go.  
+Q9. What do you think could be improved about Healthpak?  
+A: I would like to see a quicker process to complete the Healthpak registration.  
+Q10. If there was a technology that could help you restore your confidence in travelling, what features (functions) do you think it should have  
+A: I think it must be relatively simple to use.  
 
 Interviewee D  
-Q1. May I ask your age?
-A: 27 years old
-Q2.Is it convenient to ask what is the condition of your eyes?
-A: I am rather severely amblyopic.
-Q3.How long has this condition lasted?
-A:It has to be more than 10 years
-Q4.How has your visual impairment affected your travels?
-A: It is definitely not easy to get around, and I am often affected by external factors such as car horns.
-Q5. During the epidemic, did your visual impairment have any additional impact on your travels?
-A:The epidemic prevention and control caused public resources to be stretched, and there was no extra care for special people like us, so I think it was still more inconvenient than before.
-Q6. How would you rate your confidence in travelling if the score is 10 out of 10?
-A: 1 out of 10
-Q7. What do you think affects your confidence in travelling?
-A: It is not safe for me to go out, so I try to go out less often
-Q8. What do you think about Health kit?
-A:The system of Healthpak is not very convenient, and it often gets stuck, which is not very good.
-Q9. What do you think can be improved about Healthpak?
-A: It could be more stable and faster.
-Q10. If there is a technology that can help you restore confidence in travelling, what features (functions) do you think the technology should have
-A:I think it needs to be more simple and clear so that we, the special people, can use it more comfortably.
+Q1. May I ask your age?  
+A: 27 years old  
+Q2.Is it convenient to ask what the condition of your eyes is?  
+A: I am rather severely amblyopic.  
+Q3.How long has this condition lasted?  
+A:It has to be more than 10 years  
+Q4.How has your visual impairment affected your travels?  
+A: It is definitely not easy to get around, and I am often affected by external factors such as car horns.  
+Q5. During the epidemic, did your visual impairment have any additional impact on your travels?  
+A:The epidemic prevention and control caused public resources to be stretched, and there was no extra care for special people like us, so I think it was still more inconvenient than before.  
+Q6. How would you rate your confidence in travelling if the score is 10 out of 10?  
+A: 1 out of 10  
+Q7. What do you think affects your confidence in travelling?  
+A: It is not safe for me to go out, so I try to go out less often  
+Q8. What do you think about Health kit?  
+A:The system of Healthpak is not very convenient, and it often gets stuck, which is not very good.  
+Q9. What do you think can be improved about Healthpak?  
+A: It could be more stable and faster.  
+Q10. If there is a technology that can help you restore confidence in travelling, what features (functions) do you think the technology should have  
+A:I think it needs to be more simple and clear so that we, the special people, can use it more comfortably.  
 
 
 

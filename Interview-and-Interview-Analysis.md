@@ -4,13 +4,13 @@
 In this section, a large number of researches was carried out to identify social problems and design opportunities. In order to verify the results of the search and the questionnaire and to make the conclusions more reliable, an interview was used to collect the data.
 
 ## Interview questions & script  
-Q1:What is your age and occupation? 
-Q2:What factors do you think will affect confidence in travelling during the pandemic? 
-Q3:Do you use public areas/facilities during the pandemic? What about frequency? 
-Q4:What do you think are the main difficulties people encounter when travelling during the pandemic? 
-Q5:Do you often travel during a pandemic? How often? 
-Q6:What is your preferred mode of travel during an epidemic? 
-Q7:What do you think are some ways to increase confidence in travelling during an epidemic? 
+Q1:What is your age and occupation?  
+Q2:What factors do you think will affect confidence in travelling during the pandemic?  
+Q3:Do you use public areas/facilities during the pandemic? What about frequency?  
+Q4:What do you think are the main difficulties people encounter when travelling during the pandemic?  
+Q5:Do you often travel during a pandemic? How often?  
+Q6:What is your preferred mode of travel during an epidemic?  
+Q7:What do you think are some ways to increase confidence in travelling during an epidemic?  
 
 Interview 1 
 Q1:What is your age and occupation?

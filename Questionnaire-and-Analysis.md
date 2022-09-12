@@ -31,7 +31,7 @@ The interviews indicated that over 60% of the participants made daily trips. 70%
 ## intro
 Out of a large group of people, we chose travellers as our target audience. To do this, we ran additional questionnaires to look for possible problems and design opportunities.
 
-analyse
+## analyse
 A total of 25 people participated in this questionnaire, 17 of them men and 8 women. In terms of age, 1 person (4%) was between 1 and 15 years old, 6 people (24%) were between 15 and 30 years old, 5 people (20%) were between 30 and 50 years old, 3 people (12%) were between 50 and 65 years old, and 10 people (40%) were older than 65 years old.
 
 Of the many participants, 36% will travel daily and 88% will have travelled during the epidemic, with almost half of these travelling on an annual basis. This means that more than half would make multiple trips in a year. In the scoring of information about travel, 64% of participants gave a negative rating, 20% were neutral and only 16% gave a positive rating. This shows that there is still a demand for travel, but most people lack confidence in travelling. With a more in-depth analysis, there are three factors that influence the confidence of travellers to travel.

@@ -29,7 +29,22 @@ The interviews indicated that over 60% of the participants made daily trips. 70%
 
 # Concept Proposal
 ## intro
-Out of a large group of people, we chose travelers as our target audience. To do this, we ran additional questionnaires to look for possible problems and design opportunities.一共有25人参与了本次的问卷，其中有17个男人，8个女人。在年龄方面，1个人（4%）在1~15岁之间，6个人（24%）在15~30岁之间，5个人（20%）在30~50岁之间，3个人（12%）在50~65岁之间，有10个人（40%）的年龄大于65岁。其中有36%的人会进行每日出行，并且有88%的参与者在疫情期间进行过旅行，其中将近一半的人是按年进行旅行。这意味着有超过一半的人会在一年内进行多次旅行。在有关出行信息的打分中，有64%的参与者给予了负面的评分，有20%的人保持中立，只有16%的给出了积极的评分。这足以说明人们仍然有旅行的需求但是大多人缺少出行信心。随着更深入的分析一共有三种因素影响着旅客的出行信心。
+Out of a large group of people, we chose travelers as our target audience. To do this, we ran additional questionnaires to look for possible problems and design opportunities.
+
+analyse
+A total of 25 people participated in this questionnaire, 17 of them men and 8 women. In terms of age, 1 person (4%) was between 1 and 15 years old, 6 people (24%) were between 15 and 30 years old, 5 people (20%) were between 30 and 50 years old, 3 people (12%) were between 50 and 65 years old, and 10 people (40%) were older than 65 years old.
+
+Of the many participants, 36% will travel daily and 88% will have travelled during the epidemic, with almost half of these travelling on an annual basis. This means that more than half would make multiple trips in a year. In the scoring of information about travel, 64% of participants gave a negative rating, 20% were neutral and only 16% gave a positive rating. This shows that there is still a demand for travel, but most people lack confidence in travelling. With a more in-depth analysis, there are three factors that influence the confidence of travellers to travel.
+* A rigorous and cumbersome covid detection process
+* Insufficient information for self-protection
+* Causes problems for others (not skilled in the use of electronic equipment/related technology)
+
+there are 4 main functions that The participants wanted to be included in the future technology
+* 1. Information tracking on pandemic
+* 2. Care model for people who face difficulties in using technology
+* 3. A simpler and faster health screening system
+* 4. Screening and presentation of pandemic information
+
 
 link: https://forms.gle/Ej2Zwn9612FEkHzM6
 

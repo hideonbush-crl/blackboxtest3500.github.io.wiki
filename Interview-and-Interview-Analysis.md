@@ -4,15 +4,15 @@
 In this section, a large number of researches was carried out to identify social problems and design opportunities. In order to verify the results of the search and the questionnaire and to make the conclusions more reliable, an interview was used to collect the data.
 
 ## Interview questions & script
-Q1:What is your age and occupation?
-Q2:What factors do you think will affect confidence in travelling during the pandemic?
-Q3:Do you use public areas/facilities during the pandemic? What about frequency?
-Q4:What do you think are the main difficulties people encounter when travelling during the pandemic?
-Q5:Do you often travel during a pandemic? How often?
-Q6:What is your preferred mode of travel during an epidemic?
-Q7:What do you think are some ways to increase confidence in travelling during an epidemic?
+Q1:What is your age and occupation? 
+Q2:What factors do you think will affect confidence in travelling during the pandemic? 
+Q3:Do you use public areas/facilities during the pandemic? What about frequency? 
+Q4:What do you think are the main difficulties people encounter when travelling during the pandemic? 
+Q5:Do you often travel during a pandemic? How often? 
+Q6:What is your preferred mode of travel during an epidemic? 
+Q7:What do you think are some ways to increase confidence in travelling during an epidemic? 
 
-Interview 1
+Interview 1 
 Q1:What is your age and occupation?
 Respondent A: Hi! I am a university student for now and I am 22 years old.
 
@@ -37,7 +37,7 @@ Respondent A: Find a good destination, somewhere less crowded. Less contact with
 End
 Respondent A:Does it help? Oh great. No worries!
 
-Interview 2
+Interview 2 
 Q1:What is your age and occupation?
 I'm 63 years old and I'm a retired teacher.
 
@@ -59,7 +59,7 @@ If it's a short distance, I would choose to walk. However, for longer distances 
 Q7:What do you think are some ways to increase confidence in travelling during an epidemic?
 I think wearing a mask when you go out, keeping your hands clean, and then avoiding crowded places.
 
-Interview 3
+Interview 3 
 Q1:What is your age and occupation?
 I am 21 years old and my occupation is a student.
 
@@ -81,7 +81,7 @@ I prefer to travel by private car, but I don't own a car, so I can only use the 
 Q7:What do you think are some ways to increase confidence in travelling during an epidemic?
 I think that when people can clearly know if the area around them is safe, it can effectively improve people's confidence in travel.
 
-Interview 4
+Interview 4 
 Q1: What is your age and occupation?
 I am an HR manager, and I am 35 years old.
 
@@ -103,7 +103,7 @@ I prefer to drive myself to places if they are accessible by car, as I don't hav
 Q7: What do you think are some ways to increase confidence in travelling during an epidemic?
 If people can take the initiative to wear masks and increase their social distance in public areas, this will put those around you at ease. During a pandemic, it would also give people more peace of mind to know when public facilities are sanitised.
 
-Interview 5
+Interview 5 
 Q1:What is your age and occupation?
 I’m 27 years old now, and my job is an uber driver.
 

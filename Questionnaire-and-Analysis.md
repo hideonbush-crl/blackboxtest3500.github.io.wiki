@@ -40,10 +40,10 @@ Of the many participants, 36% will travel daily and 88% will have travelled duri
 * Causes problems for others (not skilled in the use of electronic equipment/related technology)
 
 there are 4 main functions that The participants wanted to be included in the future technology
-1. Information tracking on pandemic
-2. Care model for people who face difficulties in using technology
-3. A simpler and faster health screening system
-4. Screening and presentation of pandemic information
+ 1. Information tracking on pandemic
+ 2. Care model for people who face difficulties in using technology
+ 3. A simpler and faster health screening system
+ 4. Screening and presentation of pandemic information
 
 
 link: https://forms.gle/Ej2Zwn9612FEkHzM6

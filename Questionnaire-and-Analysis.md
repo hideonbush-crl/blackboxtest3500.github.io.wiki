@@ -25,7 +25,9 @@ In order to investigate and confirm the current situation of the Chinese people 
 
 The interviews indicated that over 60% of the participants made daily trips. 70% of participants were confident in their travel and felt there was nothing to worry about. In addition, more than half of the participants felt that travelling was virtually risk-free in the current environment. And 85% rated their confidence in travelling as more than 3 out of 5. This means that the majority of participants have a positive attitude towards travelling. When I analysed the data in more depth, I found that almost all participants with positive attitudes appreciated the health kit. One participant said, "It is the health kit that gives me confidence in travelling". The graphs are shown below:
 
+### analyze(*****)
 
+### analyze(*****)
 
 # Concept Proposal
 ## intro

@@ -426,7 +426,7 @@ Yes, as it would provide me with confidence when travelling.
 ### Interviewee 4
 1. Have you travelled recently? What problems have you encountered?
 
-Yes. Travelling is much more of a challenge. Compared to before the pandemic, travelling now requires a covid test; in some places, wearing a mask is needed. My children are also more worried about me and fear I am at risk of infection.
+Yes. Travelling is much more of a challenge. Compared to before the pandemic, travelling now requires a covid test; in some places, wearing a mask is needed. My children are also more worried about me and fear I am at risk of infection. Social distance has increased due to the epidemic, and it can sometimes be challenging to seek help. When I don't get help, I get frustrated because I am not proficient in using some software, but it is normal to get older and not be familiar with mobile phones.
 
 2. How confident were you in travelling during the pandemic? Can you tell me about it?
 

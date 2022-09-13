@@ -335,6 +335,8 @@ Problems/Concerns:
 - Fear of being infected (Interviewee 2)
 - Older people do not show particularly well after getting covid (Interviewee 3)
 - The browser has too much display of unwanted information (Interviewee 4)
+- Sometimes get frustrated because not skilled in using some software.(Interviewee 4)
+- Social distance becomes distant because of the epidemic, and seeking help becomes difficult.(Interviewee 4)
 - The statistic is not specific (Interviewee 5)
 
 
@@ -344,6 +346,7 @@ Users want:
 - Visualise how many cases there are in a specific area. (Interviewee 3)
 - “.. The interface would be better if it were simpler...” (Interviewee 3)
 - Easy and fast to show the covid-19 test result. (Interviewee 4)
+- Not having to seek help from others.(Interviewee 4)
 - “It would be nice if the relevant information was updated more quickly.” (Interviewee 5)
 
 

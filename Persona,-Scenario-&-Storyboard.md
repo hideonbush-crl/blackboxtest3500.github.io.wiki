@@ -2,7 +2,7 @@
 This section is the persona, scenario and storyboard created for our application. Helping us to better define our target users and the implementation of specific features, finding some usability and design issues.
 
 ## Persona
-![image](https://user-images.githubusercontent.com/84514165/190029867-f8de4d8c-cd79-4644-9289-93bb3a541347.png)
+![image](https://user-images.githubusercontent.com/84514165/190033039-dc133efd-dc3b-49cf-88b7-cf0edcff892e.png)
 
 # Storyboard & scenario
 ![image](https://user-images.githubusercontent.com/84514165/190030630-48921230-62d4-48af-b4e2-c6119f360d1a.png)

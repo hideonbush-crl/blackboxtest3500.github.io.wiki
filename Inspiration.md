@@ -5,7 +5,7 @@ The experiences (positive & negative) of the designers of related works will be 
 •	engage your audience, initially & throughout the experience<br>
 •	understand the location you will be designing for<br>
 •	generate ideas for your experience.<br>
-Below you will see suggestions for how to approach this depending on your 'focus', as well as examples of locative media works that you may want to explore.
+
 <br><br>
 Previous productions have generally been on music, short videos and social media platforms. Our design complements several of their existing technologies and works and incorporates their strengths. But they have some very appropriate interactions that we can learn from.<br>
 Relevant designer experience is not easy for us to find, but we can find user reviews and feedback from other software and platforms. By analyzing their results we can get a clearer direction for the overall design.<br>

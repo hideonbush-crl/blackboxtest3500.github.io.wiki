@@ -20,12 +20,12 @@ for searching music,
 **relationships**
 
 # Trajectory
-trajectory：
-sharing music： 
-Have a music to ready to share  
-Login APP  
-Add music script – success/fail  
-Add related photos & comments -  success/fail    
-Add emoji - success/fail  
-Share - success/fail  
+trajectory:  
+* sharing music:  
+* Have music ready to share  
+* Login APP  
+* Add music script – success/fail  
+* Add related photos & comments -  success/fail    
+* Add emoji - success/fail  
+* Share - success/fail  
 

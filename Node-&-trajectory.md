@@ -5,7 +5,7 @@
 
 **site**: digital application  
 
-**inner trajectory: **
+**inner trajectory**:
 for sharing music, add music -> add photo -> add emoji -> success  
 for searching music,  
 

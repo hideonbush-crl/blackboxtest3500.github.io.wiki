@@ -10,6 +10,7 @@
 [Framework](Framework)
 
   - [Motivations, aims & outcomes](MOTIVATIONS,-AIMS-&-OUTCOMES)
+  - [Inspiration](Inspiration)
 
 [Prototype](Prototype)
 

@@ -1,3 +1,4 @@
+Node# 
 **trigger**: you want to share or search for music at any place at any time.  
 
 **type/theme**: clue-solve, view content, instruction  
@@ -17,3 +18,5 @@ for searching music,
 
 
 **relationships**
+
+# Trajectory

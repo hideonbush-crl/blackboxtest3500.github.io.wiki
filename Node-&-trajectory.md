@@ -21,7 +21,7 @@ for searching music,
 
 # Trajectory
 trajectory：
-sharing music：
+sharing music： 
 Have a music to ready to share  
 Login APP  
 Add music script – success/fail  

@@ -11,6 +11,8 @@
 
   - [Motivations, aims & outcomes](MOTIVATIONS,-AIMS-&-OUTCOMES)
   - [Inspiration](Inspiration)
+  - [Site](Site)
+  - [People](People)
   - [Node & trajectory](Node-&-trajectory)
 
 

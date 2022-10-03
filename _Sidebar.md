@@ -13,6 +13,8 @@
   - [Inspiration](Inspiration)
   - [Site](Site)
   - [People](People)
+  - [Resources](Resources)
+  - [Theme &/or Narrative](Theme-&/or-Narrative)
   - [Node & trajectory](Node-&-trajectory)
 
 

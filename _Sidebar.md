@@ -10,9 +10,9 @@
 [**Research](Research)
   - [Domain Research](Domain-Research)
   - [Additional Research](Additional-Research)
-  - [Interviw and Interview Analysis]()
-  - [Questionnaire and Analysis]()
-  - [Persona, Scenario & Storyboard]()
+  - [Interview and Analysis](Interview-and-Analysis)
+  - [Questionnaire and Analysis](Questionnaires-and-Analysis)
+  - [Persona, Scenario & Storyboard](Scenario-Storyboard)
 
 
 

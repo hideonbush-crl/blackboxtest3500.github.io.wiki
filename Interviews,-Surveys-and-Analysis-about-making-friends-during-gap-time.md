@@ -1,13 +1,11 @@
-## Interview 1 (Interviews conducted in conjunction with observations and surveys)
-
-
-
-
-
-
-## Interview 2 (After observations, surveys and interviews with potential users.)
-
+## Summary
 The interview and survey found that the students were very interested in making friends during the gap time. The main focus of this interview was on the student's thoughts about making new friends and where they could make the most friends at UQ.
+(After observations, surveys and interviews with potential users.)
+
+
+### Survey
+
+### Interview and results for making friends 
 
 ### Interviewee 1
 **Q1: What do you think about making friends at university?**
@@ -47,3 +45,5 @@ It could be having fun doing things together, like eating together and playing g
 
 **Q3: What location of the university would you like to make friends with, and why?**
 Clubs. Find a club that interests you or an activity that interests you. I like swimming, and I go swimming at weekends to relax, where I can meet people who like swimming as much as I do, and I have made a lot of friends there, and we often meet up to go swimming together
+
+

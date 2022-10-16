@@ -10,7 +10,7 @@
 [**Research](Research)
   - [Domain Research](Domain-Research)
   - [Additional Research](Additional-Research)
-  - [Interview and Analysis](Interview-and-Analysis)
+  - [Interview and Analysis](https://github.com/hideonbush-crl/blackboxtest3500.github.io/wiki/Observation,-Surveys-and-Analysis)
   - [Questionnaire and Analysis](Questionnaires-and-Analysis)
   - [Persona, Scenario & Storyboard](Scenario-Storyboard)
 

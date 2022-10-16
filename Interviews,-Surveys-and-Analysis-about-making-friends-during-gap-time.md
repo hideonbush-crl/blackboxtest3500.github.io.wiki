@@ -51,6 +51,31 @@ It could be having fun doing things together, like eating together and playing g
 **Q3: What location of the university would you like to make friends with, and why?**
 Clubs. Find a club that interests you or an activity that interests you. I like swimming, and I go swimming at weekends to relax, where I can meet people who like swimming as much as I do, and I have made a lot of friends there, and we often meet up to go swimming together
 
+### Interviewee 4
+**Q1: What do you think about making friends at university?**
+It is necessary for me! I wouldn't say I like walking alone, going to class, or having lunch alone. For uni students, making friends is one of the essential things. 
+
+
+**Q2: What aspects will you consider when you make new friends, and why?**
+The most important aspect is that we have the same interest; if we don't, starting and maintaining a relationship is complicated. If I share the most exciting things that happened today, my friends do not care, so what is the point I make friends with them?
+
+
+**Q3: What location of the university would you like to make friends with, and why?**
+In the classroom, as we have the same class, we might have a chance to talk about the courses, majors and degrees.
+
+
+### Interviewee 5
+**Q1: What do you think about making friends at university?**
+At uni, people around me are mostly the same age, and I can meet people with common interests, which excites me. So I would like to make friends at uni.
+
+
+**Q2: What aspects will you consider when you make new friends, and why?**
+Attracted to the same thing. For instance, the latest movie or the latest song, then we could have a good discussion about it.
+
+
+**Q3: What location of the university would you like to make friends with, and why?**
+Great Court, maybe. UQ always has events over there, and people there seem not busy.
+
 
 ## Analysis
 In terms of making friends at university, the survey found that most students need to make friends and prefer to make friends with people who share the same interests. The place where they feel they are most likely to make friends in Great Court. We can conclude from the interviews that it is indisputable that most students have had some experience of making friends before going to university. They have been able to identify the type of friends they need and have made some sense of their friendships, knowing and understanding themselves and their own needs for friends. They do not think it matters where they are at university, but rather that they have something to talk about.

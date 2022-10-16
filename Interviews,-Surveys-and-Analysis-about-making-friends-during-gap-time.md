@@ -53,3 +53,4 @@ Clubs. Find a club that interests you or an activity that interests you. I like 
 
 
 ## Analysis
+In terms of making friends at university, the survey found that most students need to make friends and prefer to make friends with people who share the same interests. The place where they feel they are most likely to make friends in Great Court. We can conclude from the interviews that it is indisputable that most students have had some experience of making friends before going to university. They have been able to identify the type of friends they need and have made some sense of their friendships, knowing and understanding themselves and their own needs for friends. They do not think it matters where they are at university, but rather that they have something to talk about.

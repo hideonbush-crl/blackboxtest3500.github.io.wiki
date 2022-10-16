@@ -29,7 +29,7 @@
 
 [Prototype](Prototype)
 
-  - [Mid-Fedelity Prototype - Version 1](Mid-Fedelity-Prototype---Version-1)
+  - [Mid-Fidelity Prototype - Version 1](Mid-Fidelity-Prototype---Version-1)
 
 
 [Evaluation](Evaluation)

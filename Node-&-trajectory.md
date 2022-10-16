@@ -51,7 +51,7 @@ trajectory:
 
 # Trajectory version2
 
-![trajectory](assets/framework/Trajectory .png)
+![trajectory](https://github.com/hideonbush-crl/blackboxtest3500.github.io/blob/main/assets/framework/Trajectory%20.png)
 
 
 

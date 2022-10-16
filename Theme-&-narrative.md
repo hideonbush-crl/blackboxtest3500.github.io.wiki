@@ -1,7 +1,7 @@
 ## Theme & Narrative
 
-The combination of photos and music makes it seem more engaging and allows the person being shared to empathise with the participants. The narrative is that it is sometimes difficult for participants to share with others what they are doing and how they are feeling when listening to a song. Therefore, when sharing music, sharing the corresponding scenes and emotions together can reinforce the empathy of the person being shared and the participants.
+Sharing music allows people to find others with common musical preferences, thus allowing them to create conversations and improve social interaction. Their argument is that students often choose to listen to music when they are alone, not only because it is a way to relax but also because they do not have friends to talk to during class breaks. Similar musical preferences are more likely to contribute to the social attraction, so finding people in the same area who share similar preferences gives the opportunity to create conversations and increase social interaction.
 
 ## Linear vs Non-Linear
 
-The Non-linear design gives the user a chance to access to multiple paths to explore finding empathy.
+The Non-linear design gives the user a chance to access people who have the same musical preferences as themselves and the opportunity to create conversations and have social interactions.

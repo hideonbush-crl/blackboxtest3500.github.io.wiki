@@ -23,7 +23,7 @@
   - [Site](Site)
   - [People](People)
   - [Resources](Resources)
-  - [Theme &/or Narrative](Theme-&/or-Narrative)
+  - [Theme &/or Narrative](https://github.com/hideonbush-crl/blackboxtest3500.github.io/wiki/Theme-&-narrative)
   - [Node & trajectory](Node-&-trajectory)
 
 

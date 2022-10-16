@@ -10,7 +10,7 @@ The previous interview and survey found that the students were very interested i
 
 
 ## Interviews
-Some small interviews were conducted to get some more accurate data on students' perceptions of making friends
+Some short interviews were conducted to get some more accurate data on students' perceptions of making friends.
 
 ### Interviewee 1
 **Q1: What do you think about making friends at university?**

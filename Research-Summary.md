@@ -15,5 +15,5 @@ In this way, we have found design opportunities: How can we improve technology f
 
 From the research, it was concluded that the necessary features of our prototype were
 
-1. In a specific area, the Great Lawn, in order to facilitate social interaction between students in the gap time between classes.
-2. To show the different musical tastes of the students, in order to enhance the opportunities for students to interact with others.
+1. In a specific area, the Great Court, in order to facilitate social interaction between students in the gap time between classes.
+2. To show the different musical preferences of the students, in order to enhance the opportunities for students to interact with others.

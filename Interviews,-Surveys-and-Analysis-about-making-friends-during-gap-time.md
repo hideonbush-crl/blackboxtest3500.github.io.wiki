@@ -1,11 +1,16 @@
 ## Summary
-The interview and survey found that the students were very interested in making friends during the gap time. The main focus of this interview was on the student's thoughts about making new friends and where they could make the most friends at UQ.
+The previous interview and survey found that the students were very interested in making friends during the gap time. The main focus of this interview was on the student's thoughts about making new friends and where they could make the most friends at UQ.
 (After observations, surveys and interviews with potential users.)
 
 
-### Survey
+## Survey
+<img width="622" alt="Screen Shot 2022-10-16 at 10 38 18" src="https://user-images.githubusercontent.com/90740412/196012535-f50a6ff5-c15c-40eb-aae3-3c7622ec3c0d.png">
+<img width="622" alt="Screen Shot 2022-10-16 at 10 38 30" src="https://user-images.githubusercontent.com/90740412/196012538-f0fab019-dda0-4c59-806b-562163c7543c.png">
+<img width="622" alt="Screen Shot 2022-10-16 at 10 38 39" src="https://user-images.githubusercontent.com/90740412/196012541-340b3d69-f9bc-4855-a419-b61b30621678.png">
 
-### Interview and results for making friends 
+
+## Interviews
+Some small interviews were conducted to get some more accurate data on students' perceptions of making friends
 
 ### Interviewee 1
 **Q1: What do you think about making friends at university?**
@@ -47,3 +52,4 @@ It could be having fun doing things together, like eating together and playing g
 Clubs. Find a club that interests you or an activity that interests you. I like swimming, and I go swimming at weekends to relax, where I can meet people who like swimming as much as I do, and I have made a lot of friends there, and we often meet up to go swimming together
 
 
+## Analysis

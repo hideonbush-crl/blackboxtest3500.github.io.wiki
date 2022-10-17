@@ -9,7 +9,7 @@ Objective: To help students find friends on Great Court through music during gap
 •	do you want to try out a new piece of technology?<br>
 •	do you just plain have a great idea for an interactive experience?<br>
 <br><br>
-The motivation for creating this experience was a widespread phenomenal problem discovered through daily communication and observation. I do not wish to amplify this problem, which is a relatively easy and common, but not serious problem. But there is a huge need for it. The technology we have designed is very innovative, it is a technology that does not exist now, but in fact we have pieced together existing technologies and discovered an innovative technology that can solve the problem very well. I have good ideas about how to interact. Music and emotion are inextricably linked and we wanted people to be able to add music to different scenarios and add or draw an emoji to his music to express his mood when confronted with the scenario.
+The motivation for creating this experience was a widespread phenomenal problem discovered through daily communication, observation and interview. I do not wish to amplify this problem, which is a relatively easy and common, but not serious problem. But there is a huge need for it. The technology we have designed is very innovative, it is a technology that does not exist now, but in fact we have pieced together existing technologies and discovered an innovative technology that can solve the problem very well. I have good ideas about how to interact. We hope that students can meet more friends by having a common musical preference as a key to unlocking social interaction. We have set up each genre to display a different colour on the map and students can identify other people's musical preferences by clicking on other coloured dots.
 <br><br>
 ## What do you want to achieve...<br>
 •	for yourself?
@@ -19,7 +19,7 @@ The motivation for creating this experience was a widespread phenomenal problem 
 •	for others?
 (awareness of an issue, increase in business)<br>
 <br><br>
-By implementing the full functionality of this app, it will provide a platform for my participants, including me, to find empathy through music sharing. Bringing great emotional value to people, more time can be spent in a healthy emotional state, which can help people's mental health a lot. Emotions are one of the most important parts of being human. Hopefully people can enjoy the full range of emotions and wander through a sea full of different emotions. For some casual users it can also be a platform to find new music. I think the most basic requirement for a song is that it brings out the emotions in people.
+By implementing the full functionality of this app, it will provide students with a great platform to spend their free time in casual friendships and find friends through music sharing. It's a great way to relieve anxiety and help people's mental health. It can also be a platform for some casual users to find new music. I think the most basic requirement for a song is that it inspires emotion and resonates with others.
 <br><br>
 ## What, if any, outcomes would you like to see as a result of:
 •	designing the experience<br>
@@ -29,8 +29,9 @@ By implementing the full functionality of this app, it will provide a platform f
 •	surveys & interviews to assess engagement/enjoyment?<br>
 •	financial data?<br>
 •	reviews/popularity?<br><br>
-For the results, I wanted users to have a more accurate, efficient and even private music sharing experience. So, our design will be completely focused on taking care of the user's emotional experience. We will ensure that the user's emotions are not destroyed during the use of our technology but that they quickly find empathy and fall into or out of the emotions.
+For the results, we hope that students will find friends who share the same Gap time and like the music. Most people are alone with nothing to do in their free time and we want to improve this.
 <br>
-Our app has to be improved based on user feedback because the diversity of emotions makes it difficult to cater for every emotion of every person from the start. When there are bad reviews, that's where we need to focus our attention. Surveys and interviews are both desirable, people's quick and intuitive comments are the part that needs more attention.
+Our app has to be improved based on user feedback, because the way people communicate with each other doesn't necessarily match every user and we need to pay extra attention to different suggestions and comments when they come in. The user experience is where we are most concerned. Whether observations, interviews, or surveys are desirable, people's quick and intuitive comments are the part that needs more attention.
+
 <br><br>
 We will place our goals and aspirations in a conspicuous place.

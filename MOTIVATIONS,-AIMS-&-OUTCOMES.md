@@ -1,7 +1,7 @@
 # MOTIVATIONS, AIMS & OUTCOMES
 ## Part of laying the foundation for design is defining the why & what for.
 
-Objective: To help people share music accurately and efficiently when they need to seek empathy through music sharing, at any time and any place. 
+Objective: To help students find friends on Great Court through music during gap time between classes.
 
 ## Why have you decided to create this experience?<br>
 •	has this idea sprung from a specific need?<br>

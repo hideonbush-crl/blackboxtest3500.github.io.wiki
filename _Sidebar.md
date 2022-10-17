@@ -26,6 +26,7 @@
   - [Resources](Resources)
   - [Theme &/or Narrative](https://github.com/hideonbush-crl/blackboxtest3500.github.io/wiki/Theme-&-narrative)
   - [Node & trajectory](Node-&-trajectory)
+  - [Tools & Publicface](Tools-&-Publicface)
 
 
 [Prototype](Prototype)

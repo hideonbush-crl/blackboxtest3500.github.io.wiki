@@ -1,0 +1,6 @@
+# Tools
+Our project is an application based on mobile device and website. During the prototyping process, we used InVision to design low-fidelity prototypes, mid-fidelity prototypes, and high-fidelity prototypes, and during the design process, we improved the prototypes through user testing. Users only need to use mobile devices, such as mobile phones and tablets, to use and test our designed applications.
+After finalizing the prototype, we decided to implement it using the website and unity.
+# Publicface
+A popular application must have a clear usage flow, so we have been focusing on how to make it easier for users to use the application. Using visuals to entice users to click buttons is a very effective way to guide users when they are confused in an interface.
+The main function of this app is to find the same type of people through music and make them friends. People can match different people through the type of music they like, and increase the relationship between people by sharing music.

@@ -42,5 +42,5 @@
 
 [Evaluation](Evaluation)
   - [Heuristic Evaluation]()
-  - [Cognitive Walkthrough]()
+  - [Cognitive Walkthrough](Cognitive-Walkthrough)
 

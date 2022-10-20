@@ -36,3 +36,14 @@ Operation steps:  1. Click on the location point of the other user. 2. View the 
 
 <img width="744" alt="截屏2022-10-20 下午6 55 31" src="https://user-images.githubusercontent.com/88147868/196905581-55031f5b-e9df-4dbb-a568-9cc102be52df.png">
 
+
+# Heuristic Evaluation
+**Expert :1**
+![3-1](https://user-images.githubusercontent.com/88662531/196875752-17610134-15bb-4d98-bc27-0a3a69872a86.jpg)
+![3-2](https://user-images.githubusercontent.com/88662531/196875765-b81fba7f-6d56-4a4e-ab23-3aae6b2ed29b.jpg)
+**Expert 2**
+![3-3](https://user-images.githubusercontent.com/88662531/196877188-e7578ec5-2b8f-4355-be03-919a24e4b364.jpg)
+![3-4](https://user-images.githubusercontent.com/88662531/196877217-4c43d55f-cbde-405e-af3d-81a70b4c00dc.jpg)
+**Analysis:** Through the cognitive exercise, we found it important to add some elements to the function of listening together. Music is great for helping people to empathise emotionally, but other detailed features can act as catalysts to inspire stronger empathy and make making friends a breeze.
+
+**Changes:** We have added the ability to add emojis to music in order to address relevant social issues. In addition, through the cognitive exercise, we found that communicating with people with a common interest is not enough to achieve social results. Adding friends is an important feature to help people stay in touch with their friends, even if it is very common but necessary in dating-related software.

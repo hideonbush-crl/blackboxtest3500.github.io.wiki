@@ -33,11 +33,6 @@
   - [Prototype-Form-&-Technology-Stack](Prototype-Form-&-Technology-Stack)
 
 
-**Evaluation**
-  - [Heuristic Evaluation](Heuristic-Evaluation)
-  - [Cognitive Walkthrough](Cognitive-Walkthrough)
-
-
 
 <br><br><br><br>
 Research about travel confidence (previous work)

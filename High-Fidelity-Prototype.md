@@ -1,6 +1,6 @@
 # Introduction 
 
-Through testing and evaluation of the Mid-Fidelity Prototype Version 1, we have further improved the product and created the High fidelity prototype. This page focuses on our High-fidelity prototype and the changes made in this prototype compared to the previous prototype. 
+Through testing and evaluation of the Mid-Fidelity Prototype Version 1, we have further improved the product and created the High fidelity prototype. This page focuses on our High-fidelity prototype. The changes we will made in next prototype. The plan, process and results of the heuristic and cognitive walk-through evaluation. And the process and results of our analysis of the test results. 
 
 ## Prototype Overview
 

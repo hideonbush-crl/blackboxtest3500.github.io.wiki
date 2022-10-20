@@ -18,7 +18,7 @@ The Share Music feature allows users to share music to other users using photos 
 
 Operation steps: 1. The user uploads the song they want to upload and the corresponding photo to the sharing page. 2. The user selects the emoji that corresponds to the song. 3. After confirming the upload, the user can choose to return to the main page. And they also can choose to find other music related to the song they have uploaded.
 
-  **- List of Suggested Music**
+  **- Feature 3: List of Suggested Music**
 
 This feature will quickly suggest relevant songs that match the user's favourite style of music by collecting the most frequently searched song types.
 

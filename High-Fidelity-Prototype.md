@@ -37,6 +37,11 @@ Operation steps:  1. Click on the location point of the other user. 2. View the 
 <img width="744" alt="截屏2022-10-20 下午6 55 31" src="https://user-images.githubusercontent.com/88147868/196905581-55031f5b-e9df-4dbb-a568-9cc102be52df.png">
 
 # Cognitive Walkthrough
+
+## High Fidelity Prototype Evaluation Protocol
+<img width="555" alt="Screen Shot 2022-10-20 at 21 50 57" src="https://user-images.githubusercontent.com/90740412/196940942-7a9cee05-9750-43a6-9ff9-6fb4d3c67784.png">
+
+
 ## Purpose of the cognitive walkthrough
 The purpose of implementing a cognitive walkthrough is because the design elements of our applications are very rich and complex and may be lacking in learnability. We decided to use a cognitive walkthrough to help us identify and solve these potential problems. We hope that our final system iteration will be somewhat easier to learn and less confusing for new users to use.
 <br>
@@ -62,6 +67,11 @@ Based on the cognitive walks completed by three experts, we found that the ease 
 
 
 # Heuristic Evaluation
+
+## High Fidelity Prototype Evaluation Protocol
+<img width="547" alt="Screen Shot 2022-10-20 at 21 52 41" src="https://user-images.githubusercontent.com/90740412/196941248-cb32185c-7341-4150-b2c6-a5a97270c777.png">
+
+
 **Expert :1**
 ![3-1](https://user-images.githubusercontent.com/88662531/196875752-17610134-15bb-4d98-bc27-0a3a69872a86.jpg)
 ![3-2](https://user-images.githubusercontent.com/88662531/196875765-b81fba7f-6d56-4a4e-ab23-3aae6b2ed29b.jpg)

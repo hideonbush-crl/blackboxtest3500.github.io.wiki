@@ -10,5 +10,14 @@ Welcome to the Blackbox_Test_3500 wiki!
 
 
 
-# Stand Up Slides
-[Week 12 Presentation](https://drive.google.com/file/d/1nHk1NO-i5pteRX1NEjs413OeC5Zs_tvQ/view?usp=sharing)
+# Stand-Ups
+## Week 8 Stand-up
+Our previous domain was how to improve people's confidence during travel. In the week eight stand-up, we received feedback that the target user was not specific for the previous domain, and the social issue did not fit. So, we decided to change our domain to music sharing and did further research on this domain and find how social and/mobile technologies can be used in this aspect of the domain.
+
+## Week 10 Stand-up
+
+Our group presented our mid-fidelity prototype and research at the stand-up in week ten, and the feedback we got was that we had too many features and were not focused on solving one problem. Also, the target audience was still too large and needed to be made more specific. So we decided to focus on just one problem and use the existing research we had done to solve it. That was how to help UQ students who are bored during their gap time between classes socialise in the Great Court through music sharing and spending their gap time effectively.
+
+
+## Week 12 Presentation 
+[Week 12 Presentation slides](https://drive.google.com/file/d/1nHk1NO-i5pteRX1NEjs413OeC5Zs_tvQ/view?usp=sharing)

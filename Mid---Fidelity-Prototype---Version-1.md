@@ -25,6 +25,7 @@ Operation steps: 1. The user uploads the song they want to upload and the corres
 This feature will quickly suggest relevant songs that match the user's favourite style of music by collecting the most frequently searched song types.
 
 Operation steps: 1. Click the "Recommended SongList" button on the main menu. 2. Select the recommended song list provided by the system. 3. After selecting the song list, users can select their favourite songs from the list. 4. Then, users can add some comments below the song to share their understanding with other users. Users can also see what other users have said about the song.
+
 <img width="591" alt="截屏2022-10-20 下午3 57 30" src="https://user-images.githubusercontent.com/88147868/196868863-b521dab8-42d0-4767-8af6-7370ed5a3352.png">
 
 

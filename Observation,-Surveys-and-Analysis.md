@@ -7,7 +7,7 @@ This page shows the observation and survey results and the survey analysis docum
 
 During our observations, we went to observe the activities of the students in the school, and we found that during breaks between classes, students gathered with friends and strangers rarely talked to each other, which was evident in the café, restaurant, and the Great Court. We also found that there were more people in the Great Court during the breaks between classes, and although most of the students were almost always in groups of two or more, we also found a small number of students who were alone. So we conducted a survey on the students' gap time.
 
-### Observation
+### Interview
 #### Interview1
 Q1:Hello, are you a student at uq?
 

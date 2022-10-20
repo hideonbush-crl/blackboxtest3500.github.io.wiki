@@ -6,3 +6,9 @@ Welcome to the Blackbox_Test_3500 wiki!
 
 * It will include a full range of interactions. When a student enters Great Court, the app can detect that the student is in Great Court and show what music all the students in Great Court using the app are listening to and what they like to listen to. Users can choose to communicate with those who are interested or request to listen to music together, as well as add friends. Increasing networking opportunities and reducing time wastage through music sharing
 * We want to give the user a realistic experience through an interactive app that allows for the most realistic interaction. In addition we hope that the project will be widely used on campus and that students will have an enjoyable gap time.
+
+
+# Stand Up Slides
+
+
+# Storyboard

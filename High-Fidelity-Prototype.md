@@ -8,7 +8,7 @@ Click [here](https://schooltree.invisionapp.com/prototype/cl98oz416004a9o01mvjt3
 
 <img width="1189" alt="截屏2022-10-20 下午7 00 00" src="https://user-images.githubusercontent.com/88147868/196906174-9b80a24b-924d-4710-bd64-feeeda320d1e.png">
 
-This prototype facilitates student interaction and communication during gap time through music sharing and provides a way for UQ students to enrich their activities during gap time through the following three main functions.
+This prototype facilitates student interaction and communication during gap time through music sharing. It provides a way for UQ students to enrich their activities during gap time through the following three main functions.
 
 ## Description of main feature
 

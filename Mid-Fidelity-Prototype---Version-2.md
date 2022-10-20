@@ -1,5 +1,5 @@
 # Introduction 
-Through testing and evaluation of Mid-Fidelity Prototype Version 1, we have further modified the functionality of the product. The current product is designed for UQ students. MusiX is based on UQ's Great Court and solves the problem of student boredom between classes by increasing face-to-face conversation and social interaction through music sharing. This page focuses on our Mid-fidelity version2 prototype. The changes we will made in next prototype. The plan, process and results of the heuristic evaluation. And the process and results of our analysis of the test results.
+Through testing and evaluation of Mid-Fidelity Prototype Version 1, we have further modified the functionality of the product. The current product is designed for UQ students. MusiX is based on UQ's Great Court and solves the problem of student boredom between classes by increasing face-to-face conversation and social interaction through music sharing. This page focuses on our Mid-fidelity version2 prototype. Decision on the changes that will be made in the next prototype. The plan, process and results of the heuristic evaluation. And the process and results of our analysis of the test results.
 
 ## Prototype Overview
 Click [here](https://schooltree.invisionapp.com/prototype/cl98ov03j00499o01qcdda8o7/play) to view the Mid-Fidelity Prototype Version 2.
@@ -32,7 +32,7 @@ Operation steps: 1. Click on the location point of the other user. 2. View the i
 
 This feature allows users to leave comments for songs and share their understanding of the song with other users. Also, users can see what other users have said about the song.
 
-Operation steps: 1. Click on the location point of the other user. 2. View the information of the song the other user is listening to. 3. Click on the "Add comments to this music" button. 4. add a comments. 5. Confirm sending the comments.
+Operation steps: 1. Click on the location point of the other user. 2. View the information of the song the other user is listening to. 3. Click on the "Add comments to this music" button. 4. Add comments. 5. Confirm sending the comments.
 
 <img width="550" alt="截屏2022-10-20 下午5 41 15" src="https://user-images.githubusercontent.com/88147868/196888975-05452e60-04dc-4b84-b874-afa0e1163537.png">
 

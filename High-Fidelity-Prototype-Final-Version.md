@@ -49,3 +49,5 @@ This feature allows users to send emojis during chat to better express their moo
 Operation steps: 1. Click on the user icon in the chat page. 2. Click on the "Add friend" button.
 
 <img width="414" alt="截屏2022-10-20 下午9 48 02" src="https://user-images.githubusercontent.com/88147868/196941976-15ded89c-9cbe-4a75-b1e0-3f5c5324504d.png">
+
+# The changes made in this prototype compared to the previous prototype.

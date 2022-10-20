@@ -11,3 +11,16 @@ This section describes the design purpose of the main features in prototype and 
 The search music function allows users to find their favourite songs by means of a photo search.
 
 Operation steps: 1. Users can choose to take a photo or upload an image to upload the content they want to search to the search function page. 2. Different users may experience different emotions of the song when listening to the same song, so users can add an Emoji that matches their mood when listening to the song through a second search. 3. After completing the above, the user will be given a list of songs that match the previous search, and the user can find the most suitable music for him/her by selecting different sorting methods (a. Sorted by relevance. b. Sorted by population). 4. After selecting a song they want to enjoy, they can add comments to the song and share their understanding of the song with other users. The user can also see what other users have said about the song.
+
+  **- Feature 2: Share Music**
+
+The Share Music feature allows users to share music to other users using photos and moods as tags for the music, allowing those being shared to better understand the emotions the sharer is feeling while listening to the music.
+
+Operation steps: 1. The user uploads the song they want to upload and the corresponding photo to the sharing page. 2. The user selects the emoji that corresponds to the song. 3. After confirming the upload, the user can choose to return to the main page. And they also can choose to find other music related to the song they have uploaded.
+
+  **- List of Suggested Music**
+
+This feature will quickly suggest relevant songs that match the user's favourite style of music by collecting the most frequently searched song types.
+
+Operation steps: 1. Click the "Recommended SongList" button on the main menu. 2. Select the recommended song list provided by the system. 3. After selecting the song list, users can select their favourite songs from the list. 4. Then, users can add some comments below the song to share their understanding with other users. Users can also see what other users have said about the song.
+

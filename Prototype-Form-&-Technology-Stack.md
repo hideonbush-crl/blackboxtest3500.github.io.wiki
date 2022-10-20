@@ -4,8 +4,8 @@ This page will introduce our prototype and its technology stack.
 # Technology stack
 We used the web and Unity to create our prototype.
 
-The reason for using web pages is that they are relatively easy to develop, and they allow for most visual and interactive features. In addition, we can call on third-party map APIs to make our web pages even more gorgeous, helping us to provide the most user-friendly and vibrant experience for our users.
+The reason for using web pages is that they are relatively easy to develop and allow for most visual and interactive features. In addition, we can call on third-party map APIs to make our web pages even more gorgeous, helping us to provide the most user-friendly and vibrant experience for our users.
 
-Unity, as a powerful game engine, allows us to implement the most desirable interactive features and run them as an app on mobile phones. Unity can simulate the ideal use of the project to the greatest extent possible, allowing the user to get started as quickly as possible and experience the project in its most realistic form with minimal time and cost.
+As a powerful game engine, Unity allows us to implement the most desirable interactive features and run them as an app on mobile phones. Unity can simulate the ideal use of the project to the greatest extent possible, allowing the user to get started as quickly as possible and experience the project in its most realistic form with minimal time and cost.
 
-Finally, we plan to use this technology stack to provide a fully digital and realistic experience in our prototype.
+Finally, we plan to use this technology stack to provide our prototype with a fully digital and realistic experience.

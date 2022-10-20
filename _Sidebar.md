@@ -1,12 +1,6 @@
 # Workflow
 
 [**Home**](Home)<br><br>
-**Research**
-
-  - [Interviw and Interview Analysis](Interview-and-Interview-Analysis)
-  - [Questionnaire and Analysis](Questionnaire-and-Analysis)
-  - [Persona, Scenario & Storyboard](Persona,-Scenario-&-Storyboard)
-
 
 ****Research**
   - [Domain Research](Domain-Research)
@@ -39,9 +33,14 @@
   - [Prototype-Form-&-Technology-Stack](Prototype-Form-&-Technology-Stack)
 
 
-
-
 **Evaluation**
   - [Heuristic Evaluation](Heuristic-Evaluation)
   - [Cognitive Walkthrough](Cognitive-Walkthrough)
 
+
+
+
+Research about travel confidence (previous work)
+  - [Interviw and Interview Analysis](Interview-and-Interview-Analysis)
+  - [Questionnaire and Analysis](Questionnaire-and-Analysis)
+  - [Persona, Scenario & Storyboard](Persona,-Scenario-&-Storyboard)

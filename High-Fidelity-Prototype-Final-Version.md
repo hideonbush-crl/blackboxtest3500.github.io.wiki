@@ -6,7 +6,7 @@ MusiX, a system that was created for UQ students to solve the problem of student
 
 Click [here](https://hideonbush-crl.github.io/blackboxtest3500.github.io/) to view the High-Fidelity Prototype Final Version (Website).
 
-Click  to download the High-Fidelity Prototype Final Version (Unity).
+Click [here](https://github.com/hideonbush-crl/blackboxtest3500.github.io/archive/refs/tags/v1.0.0.zip) to download the High-Fidelity Prototype Final Version (Unity).
 
 <img width="820" alt="截屏2022-10-20 下午9 43 25" src="https://user-images.githubusercontent.com/88147868/196941514-88106cec-66e7-4d48-bcf7-174cea636822.png">
 

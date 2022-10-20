@@ -46,4 +46,12 @@ Picton, C., R Kahu, E. and J Nelson, K. (2017). Friendship supported learning �
 
 This article is helpful to our domain as it indicates that building friendships is one of the expectations that university students have even before entering university, as students look forward to meeting others who are studying the same courses and have common interests (Kahu, Nelson, & Picton, 2016). Additionally, university students look for friends mainly for people with similar preferences to themselves; they also enjoy doing the same things with their friends, increasing their interest and participation in class. This article discusses not only the positive effects of friendships on university students but also the negative effects, one of which is that friendships may distract from learning.
 
+## Article 5
+Paula W, Sandra W and Marylynn F, 2006， ‘It was nothing to do with the university, it was just the people’: the role of social support in the first‐year experience of higher education,[online], 707-722，DOI: https://doi.org/10.1080/03075070500340036
+
+**Abstract**:This article argues that to understand higher education student retention, equal emphasis needs to be placed on successful integration into the social world of the university as into the academic world. To date, sociological research reflecting first‐year students’ perceptions of the processes involved in developing social lives at university is scarce. Here the concept of ‘social support’ is used to analyse interviews with 34 first‐year students, investigating the processes through which social integration (or lack of it) influenced their decision as to whether or not to leave university. Our data support the claim that making compatible friends is essential to retention, and that students’ living arrangements are central to this process. Such friends provide direct emotional support, equivalent to family relationships, as well as buffering support in stressful situations. Course friendships and relationships with personal tutors are important but less significant, providing primarily instrumental, informational and appraisive support.
+
+**Critique**:
+
+
 

@@ -1,5 +1,5 @@
 # Introduction 
-This page mainly shows our initial Mid-fidelity prototype. The changes we will made in next prototype. The plan, process and results of the heuristic and cognitive walk-through evaluation. And the process and results of our analysis of the test results.
+This page mainly shows our initial Mid-fidelity prototype. The changes we will made in next prototype. The plan, process and results of the heuristic evaluation. And the process and results of our analysis of the test results.
 
 ## Prototype Overview
 Click [here](https://schooltree.invisionapp.com/public/prototype/sl8sl7dui004x16016rbyy5e0) to view the Mid-Fidelity Prototype Version 1.

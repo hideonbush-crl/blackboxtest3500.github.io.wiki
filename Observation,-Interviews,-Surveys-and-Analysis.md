@@ -5,7 +5,13 @@ This page shows the observation and survey results and the survey analysis docum
 
 ### Observation
 
-During our observations, we went to observe the activities of the students in the school, and we found that during breaks between classes, students gathered with friends and strangers rarely talked to each other, which was evident in the café, restaurant, and the Great Court. We also found that there were more people in the Great Court during the breaks between classes, and although most of the students were almost always in groups of two or more, we also found a small number of students who were alone. So we conducted a survey on the students' gap time.
+- By observing my classmates' friendship process, I found that most students would only engage in conversation with others when a common topic existed and had difficulty finding more ways to maintain contact when the topic ended. Although students were interested in their classmates, they were unable to initiate conversations when there was no common topic. The language barrier also has a significant impact.
+
+- The students on Great Court are divided into individuals and groups. Acquaintances will get together, but strangers will hardly ever have any conversation. Many people listen to music. There are more people in the great court in the gap time of classes.
+
+- Most of the students listening to the music were alone and enjoyed immersing themselves in the world of music very much. Their body movements are affected by the different kinds of music.
+
+During our observations, we went to observe the activities of the students at UQ, and we found that during breaks between classes, students gathered with friends and strangers rarely talked to each other, which was evident in the café, restaurant, and the Great Court. We also found that there were more people in the Great Court during the breaks between classes, and although most of the students were almost always in groups of two or more, we also found a small number of students who were alone. So we conducted a survey on the students' gap time.
 
 ### Interview
 #### Interview1

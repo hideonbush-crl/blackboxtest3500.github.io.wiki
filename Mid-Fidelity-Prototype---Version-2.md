@@ -34,4 +34,13 @@ Operation steps: 1. Click on the location point of the other user. 2. View the i
 
 <img width="550" alt="截屏2022-10-20 下午5 41 15" src="https://user-images.githubusercontent.com/88147868/196888975-05452e60-04dc-4b84-b874-afa0e1163537.png">
 
+# Heuristic Evaluation
+**Expert :1**
+![2-1](https://user-images.githubusercontent.com/88662531/196871333-a0d9300a-3135-4526-8b20-35c193e2d9f7.jpg)
+![2-2](https://user-images.githubusercontent.com/88662531/196871345-83117751-ae3a-470c-890c-96ce16c4267b.jpg)
+**Expert :2**
+![2-3](https://user-images.githubusercontent.com/88662531/196871847-e25861a1-834f-4940-9e12-f40f670bf803.jpg)
+![2-4](https://user-images.githubusercontent.com/88662531/196871857-5ebcc805-11f7-4f12-8c7c-73fefa817d53.jpg)
+**Analysis:** Based on the feedback from previous evaluations, we have updated two new features, met with him/her and commented on the music. We got feedback by finding experts to evaluate the new two features. The first meeting may feel awkward, and may not be unable to fully express their emotions. There is also the fear of meeting someone with a personality that is out of character. In reviews of the music, experts say they may receive some bad reviews, as well as reviews in different languages. This can lead to a bad reading experience.
 
+**Changes:** The results of these evaluations suggest that we plan to add listening together and chatting with him/her to future prototypes in order to facilitate sharing better.

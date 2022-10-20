@@ -1,6 +1,6 @@
 # Introduction 
 
-MusiX, a system that was created for UQ students to solve the problem of students being bored during gap time between classes on the Great Court and increase face-to-face conversation and social interaction through music sharing. This page focuses on our High-fidelity final version prototype and the changes we will made in next prototype. 
+MusiX, a system that was created for UQ students to solve the problem of students being bored during gap time between classes on the Great Court and increase face-to-face conversation and social interaction through music sharing. This page focuses on our High-fidelity final version prototype.
 
 ## Prototype Overview
 

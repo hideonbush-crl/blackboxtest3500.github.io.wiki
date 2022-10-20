@@ -8,6 +8,8 @@ This prototype facilitates student interaction and communication during gap time
 
 ## Description of main feature
 
+This section describes the design purpose of the main features in prototype and the specific operation process.
+
   - **Feature 1: Music Map**
 
 This feature is based on UQ's Great Court and shows the location and song information of users who listen to songs on Great Court. All users listening to songs on Great Court through this product will be displayed on the map. When a user uses the map to view other users who are listening to songs, the system provides the user with the name and song type of the song the other user is listening to. Users can select other users who have the same music or type of music they like to meet or add comments to the song.

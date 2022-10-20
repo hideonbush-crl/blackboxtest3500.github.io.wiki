@@ -39,5 +39,6 @@
 
 
 [Evaluation](Evaluation)
-  - [heuristic evaluation](Mid---Fidelity-Prototype---Version-)
+  - [Heuristic Evaluation]()
+  - [Cognitive Walkthrough]()
 

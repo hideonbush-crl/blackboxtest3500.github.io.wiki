@@ -1,6 +1,6 @@
 # Introduction 
 
-MusiX, a system that was created for UQ students to solve the problem of students being bored during gap time between classes on the Great Court and increase face-to-face conversation and social interaction through music sharing. This page focuses on our High-fidelity final version prototype. The changes we will made in next prototype. The plan, process and results of the heuristic and cognitive walk-through evaluation. And the process and results of our analysis of the test results.
+MusiX, a system that was created for UQ students to solve the problem of students being bored during gap time between classes on the Great Court and increase face-to-face conversation and social interaction through music sharing. This page focuses on our High-fidelity final version prototype and the changes we will made in next prototype. 
 
 ## Prototype Overview
 

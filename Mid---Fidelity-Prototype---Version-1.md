@@ -18,10 +18,13 @@ Operation steps: 1. Users can choose to take a photo or upload an image to uploa
 The Share Music feature allows users to share music to other users using photos and moods as tags for the music, allowing those being shared to better understand the emotions the sharer is feeling while listening to the music.
 
 Operation steps: 1. The user uploads the song they want to upload and the corresponding photo to the sharing page. 2. The user selects the emoji that corresponds to the song. 3. After confirming the upload, the user can choose to return to the main page. And they also can choose to find other music related to the song they have uploaded.
+<img width="591" alt="截屏2022-10-20 下午3 54 24" src="https://user-images.githubusercontent.com/88147868/196868805-aa977507-883f-437f-907b-32ef522e074c.png">
 
   - **Feature 3: List of Suggested Music**
 
 This feature will quickly suggest relevant songs that match the user's favourite style of music by collecting the most frequently searched song types.
 
 Operation steps: 1. Click the "Recommended SongList" button on the main menu. 2. Select the recommended song list provided by the system. 3. After selecting the song list, users can select their favourite songs from the list. 4. Then, users can add some comments below the song to share their understanding with other users. Users can also see what other users have said about the song.
+<img width="591" alt="截屏2022-10-20 下午3 57 30" src="https://user-images.githubusercontent.com/88147868/196868863-b521dab8-42d0-4767-8af6-7370ed5a3352.png">
+
 

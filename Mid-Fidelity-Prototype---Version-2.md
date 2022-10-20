@@ -1,5 +1,5 @@
 # Introduction 
-Through testing and evaluation of Mid-Fidelity Prototype Version 1, we have further modified the functionality of the product. The current product is designed for UQ students. MusiX is based on UQ's Great Court and solves the problem of student boredom between classes by increasing face-to-face conversation and social interaction through music sharing. This page focuses on our Mid-fidelity version2 prototype. The plan, process, and results of the heuristic evaluation. The changes made to this prototype compared to the previous one. The process and results of our analysis of the test results.
+Through testing and evaluation of Mid-Fidelity Prototype Version 1, we have further modified the functionality of the product. The current product is designed for UQ students. MusiX is based on UQ's Great Court and solves the problem of student boredom between classes by increasing face-to-face conversation and social interaction through music sharing. This page focuses on our Mid-fidelity version2 prototype and the changes made to this prototype compared to the previous one.
 
 ## Prototype Overview
 <img width="1294" alt="截屏2022-10-20 下午5 39 50" src="https://user-images.githubusercontent.com/88147868/196888602-c2ead329-066d-40ac-b338-ffaf6b6869cd.png">

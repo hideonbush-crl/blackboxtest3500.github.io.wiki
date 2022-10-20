@@ -1,1 +1,2 @@
-not raelly
+# Purpose of the cognitive walkthrough
+The purpose of implementing a cognitive walkthrough is because the design elements of our applications are very rich and complex and may be lacking in learnability. We decided to use a cognitive walkthrough to help us identify these potential problems and solve them. We hope that our final iteration of the app will be somewhat easier to learn and less confusing for new users to use.

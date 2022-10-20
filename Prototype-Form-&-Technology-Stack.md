@@ -9,3 +9,6 @@ The reason for using web pages is that they are relatively easy to develop and t
 Unity, as a powerful game engine, allows us to implement the most desirable interactive features and run them as an app on mobile phones. unity can simulate the ideal use of the project to the greatest extent possible, allowing the user to get started as quickly as possible and experience the project in its most realistic form with minimal time and cost.
 
 Finally, we plan to use this technology stack to provide a full digital and realistic experience in our prototype.
+
+# Research conclude
+基于

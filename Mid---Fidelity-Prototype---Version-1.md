@@ -7,7 +7,7 @@ Click [here](https://schooltree.invisionapp.com/public/prototype/sl8sl7dui004x16
 <img width="1440" alt="截屏2022-10-20 下午2 56 26" src="https://user-images.githubusercontent.com/88147868/196860688-b076889b-4648-400c-92b2-037d8b381a69.png">
 
 ## Description of main feature
-This section describes the design purpose of the main features in prototype and the specific operation process.
+This section describes the design purpose of the main features in the prototype and the specific operation process.
   - **Feature 1: Search Music**
 
 The search music function allows users to find their favourite songs by means of a photo search.
@@ -18,7 +18,7 @@ Operation steps: 1. Users can choose to take a photo or upload an image to uploa
 
   - **Feature 2: Share Music**
 
-The Share Music feature allows users to share music to other users using photos and moods as tags for the music, allowing those being shared to better understand the emotions the sharer is feeling while listening to the music.
+The Share Music feature allows users to share music with other users using photos and moods as tags for the music, allowing those being shared to better understand the emotions the sharer is feeling while listening to the music.
 
 Operation steps: 1. The user uploads the song they want to upload and the corresponding photo to the sharing page. 2. The user selects the emoji that corresponds to the song. 3. After confirming the upload, the user can choose to return to the main page. And they also can choose to find other music related to the song they have uploaded.
 

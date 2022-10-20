@@ -40,17 +40,17 @@ Operation steps:  1. Click on the location point of the other user. 2. View the 
 
   - **Feature 4: Add Friend**
 
-Users can choose to add each other as friends after chatting with each other， it creates more social interaction between users and thus increases the likelihood of them becoming friends further along.
+Users can choose to add each other as friends after chatting with each other; it creates more social interaction between users and thus increases the likelihood of them becoming friends further along.
 
-Operation steps: 1. Click on "+" in the chat page. 2. Select the emoji you want to send. 3. Click on Send.
+Operation steps: 1. Click on "+" on the chat page. 2. Select the emoji you want to send. 3. Click on Send.
 
 <img width="825" alt="截屏2022-10-20 下午9 47 38" src="https://user-images.githubusercontent.com/88147868/196941916-ca1bdef4-c9eb-4eef-9447-faca29f1e71e.png">
 
   - **Feature 5: Send Emoji**
 
-This feature allows users to send emojis during chat to better express their mood while listening to a song.
+This feature allows users to send emojis during the chat to better express their mood while listening to a song.
 
-Operation steps: 1. Click on the user icon in the chat page. 2. Click on the "Add friend" button.
+Operation steps: 1. Click on the user icon on the chat page. 2. Click on the "Add friend" button.
 
 <img width="414" alt="截屏2022-10-20 下午9 48 02" src="https://user-images.githubusercontent.com/88147868/196941976-15ded89c-9cbe-4a75-b1e0-3f5c5324504d.png">
 

@@ -6,3 +6,4 @@ This page mainly shows our initial Mid-fidelity prototype. The plan, process, an
 
 ## Description of main feature
 This section describes the design purpose of the main features in prototype and the specific operation process.
+  - Feature 1: Search Music

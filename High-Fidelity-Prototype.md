@@ -16,14 +16,21 @@ This feature is based on UQ's Great Court and shows the location and song inform
 
 Operation steps: 1. Select MusiX on the Spotify main screen. 2. Click on other users' location points on the Great Court map. 3. View information about the songs other users are listening to on the map. 4. Users can select other users that they are interested in.
 
+<img width="974" alt="截屏2022-10-20 下午6 53 39" src="https://user-images.githubusercontent.com/88147868/196905362-d19e2a75-0f5d-4e68-9a4a-cce60a7e1239.png">
+
   - **Feature 2: Listen Together**
 
 The function allows users to listen to songs together and creates a connection between them.
 
 Operation steps: 1. Click on the location point of the other user. 2. View the information of the song the other user is listening to. 3. Click on the “Listen Together" button. 4. Listen the music with other users.
 
+<img width="1167" alt="截屏2022-10-20 下午6 54 37" src="https://user-images.githubusercontent.com/88147868/196905499-a7ab115e-99df-4eae-bec2-ffaf94d3cc1f.png">
+
   - **Feature 3: Chat**
 
 There is also a chat function, which creates more social interaction between users and thus increases the likelihood of them becoming friends further along.
 
 Operation steps:  1. Click on the location point of the other user. 2. View the information of the song the other user is listening to. 3. Click on the “Chat with him/her” button. 4. Communicate with other users.
+
+<img width="744" alt="截屏2022-10-20 下午6 55 31" src="https://user-images.githubusercontent.com/88147868/196905581-55031f5b-e9df-4dbb-a568-9cc102be52df.png">
+
